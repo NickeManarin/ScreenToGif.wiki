@@ -1,0 +1,53 @@
+# How can I localize/translate ScreenToGif?
+
+_First thing, check if the translation isn't already done! Or up to date._ 
+
+## Requirements
+
+1. A **text editor** or maybe **Visual Studio**.
+2. The `StringResources.en.xaml` file, that contains all the translatable text.
+3. The language code (`LCID`) of your translation, something like `pt-BR` or `en`. It can be specific to a region or generic to an entire language branch.
+
+_A generic translation acts as a fallback resource if a specific translation bound to the region of your environment is not present._
+
+##Acquiring the translatable texts
+
+1. Head over the [Localization folder](https://github.com/NickeManarin/ScreenToGif/tree/master/ScreenToGif/Resources/Localization).
+2. Download any of the **xaml** files. (I recommend to download the [English](https://github.com/NickeManarin/ScreenToGif/blob/master/ScreenToGif/Resources/Localization/StringResources.en.xaml) version or the [Brazilian Portuguese](https://github.com/NickeManarin/ScreenToGif/blob/master/ScreenToGif/Resources/Localization/StringResources.pt-BR.xaml) because they are always updated)
+
+## Translating
+
+_It looks easy, but there's a lot to translate._
+
+Each `<s:String...` tag represents a translatable string, you just need to translate the content of that tag:
+
+`<s:String x:Key="Yes">Yes</s:String>`
+
+English to Brazilian Portuguese.
+
+`<s:String x:Key="Yes">Sim</s:String>`
+
+_To represent a new line, you can use &#x0d; and to represent a carriage return + new line, use &#x0d;&#x0a;_
+
+`<s:String x:Key="Editor.File.SaveProject">Save as&#x0d;Project</s:String>`
+
+## File naming
+
+Simple, name like (replace with your LCID): 
+
+**StringResources.**pt-BR**.xaml**
+
+## Testing
+
+You can test your translations by using the importer.
+
+Go to **Options **> **Language **> Bottom of the page, **Import ** and import your custom `xaml` file. 
+
+The resource that is located at the last position (bottom) of the resource list will be used as the main source for the strings. 
+
+_There's a fallback mechanism, if one resource is not found within the last resource, it will search inside the previous._
+
+## After it's done
+
+* You can send the `xaml` file as attachment to [nicke@outlook.com.br](malito:nicke@outlook.com.br).
+* Or make a pull request using Git.
