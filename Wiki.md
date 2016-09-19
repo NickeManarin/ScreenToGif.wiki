@@ -1,3 +1,5 @@
-[[How to translate ScreenToGif|Localization]] 
+![Translate](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/stylesheets/Translate.png)  
+## [[How to translate ScreenToGif|Localization]] 
 
-[[How to use ScreenToGif|Help]] 
+![Help](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/stylesheets/Help.png)  
+## [[How to use ScreenToGif|Help]] 
