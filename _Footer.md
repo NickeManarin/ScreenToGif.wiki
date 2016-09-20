@@ -1,1 +1,1 @@
-[Return home|Home]
+[[« Return home|Home]]
