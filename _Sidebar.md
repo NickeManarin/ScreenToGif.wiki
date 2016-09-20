@@ -8,6 +8,5 @@
 
 ### For Development
 
-* Visual Studio 2015
+* Visual Studio 2015 (C# 6.0)
 * .Net Framework 4.6.1
-* C# 6.0
