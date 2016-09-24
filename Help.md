@@ -4,14 +4,28 @@ Welcome to the user guide of ScreenToGif!
 
 > First, you need to understand the purpose of ScreenToGif:
 
-This tool was (and still is) mainly projected to work as a quick and small screen recorder. If you plan to record hours of fullscreen content, I recommend switching to a more advanced software.
+This free tool was (and still is) mainly projected to work as a quick and small screen recorder. If you plan to record hours of fullscreen content, I recommend switching to a more advanced software.
 
+***
 ### Recording
 
-ScreenToGif allows you to record part of your screen with the screen recorder.
+ScreenToGif allows you to record part of your screen with the **screen recorder**, the **webcam recorder** and the **board recorder**.
 
+#### Screen Recorder
+...
+
+#### Webcam Recorder
+...
+
+#### Board Recorder
+...
+
+***
 ### How to edit
 
+> This section is currently under construction.
+
+***
 ### How to save
 
 > This section is currently under construction.
