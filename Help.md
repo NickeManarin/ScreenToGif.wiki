@@ -9,7 +9,7 @@ This free tool was (and still is) mainly projected to work as a quick and small 
 ***
 ### Recording
 
-ScreenToGif allows you to record part of your screen with the **screen recorder**, the **webcam recorder** and the **board recorder**.
+ScreenToGif allows you to record part of your screen with the **[Screen Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#screen-recorder)**, the **[Webcam Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#webcam-recorder)** and the **[Board Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#board-recorder)**.
 
 #### Screen Recorder
 ...
