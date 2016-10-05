@@ -15,7 +15,7 @@ ScreenToGif allows you to record part of your screen with the **[Screen Recorder
 #### Screen Recorder
 ![Screen recorder window](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Recorder.png)
 
-The screen recorder is composed of a hollow window with some controls on the bottom.
+The screen recorder is composed of a hollow window with the main controls on the bottom.
 
 To resize the window, you can drag the borders to all sides, increasing or decreasing the size of the recording.
 
