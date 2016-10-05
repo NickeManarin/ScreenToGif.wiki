@@ -1,4 +1,5 @@
-Welcome to the user guide of ScreenToGif!
+Welcome to the user guide of ScreenToGif! 
+> This guide applies to versions 2.3 or above.
 
 ### Main objectives
 
