@@ -19,7 +19,7 @@ The screen recorder is composed of a hollow window with the main controls on the
 From the left to the right:
 
 * Snap to window: Click, drag and drop on top of a window to automatically resize and move ScreenToGif to fit.
-* Settings: It opens the Settings window.
+* Options: It opens the Options window.
 * FPS: The maximum fps of the recording.
 
 To resize the window, you can drag the borders to all sides, increasing or decreasing the size of the recording.
@@ -42,4 +42,6 @@ To resize the window, you can drag the borders to all sides, increasing or decre
 
 ### Other
 
-#### Settings
+> This section is currently under construction.
+
+#### Options
