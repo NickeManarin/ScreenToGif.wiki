@@ -19,8 +19,12 @@ The screen recorder is composed of a hollow window with the main controls on the
 From the left to the right:
 
 * Snap to window: Click, drag and drop on top of a window to automatically resize and move ScreenToGif to fit.
-* Options: It opens the Options window.
-* FPS: The maximum fps of the recording.
+* Options: It opens the [Options](https://github.com/NickeManarin/ScreenToGif/wiki/Help#options) window.
+* FPS: The maximum fps of the recording. A range value from 1 to 60 fps. A value of 15 fps means a duration of 66ms for each captured frame.
+* Width and Height: The size of the recording rectangle. You can resize to fit your needs by typing new values or by dragging the corners of the window.
+* Discard (currently hidden): 
+* Record:
+* Stop: If there's an active (or paused) recording, clicking this button will open the Editor window with your recording loaded.
 
 To resize the window, you can drag the borders to all sides, increasing or decreasing the size of the recording.
 
