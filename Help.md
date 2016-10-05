@@ -12,7 +12,11 @@ This free tool was (and still is) mainly projected to work as a quick and small 
 ScreenToGif allows you to record part of your screen with the **[Screen Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#screen-recorder)**, also there's the **[Webcam Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#webcam-recorder)** and the **[Board Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#board-recorder)**.
 
 #### Screen Recorder
-...
+![Screen recorder window](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Recorder.png)
+
+The screen recorder is composed of a hollow window with some controls on the bottom.
+
+To resize the window, you can drag the borders to all sides, increasing or decreasing the size of the recording.
 
 #### Webcam Recorder
 ...
