@@ -21,8 +21,8 @@ From the left to the right:
 * **Snap to Window**: Click, drag and drop on top of a window to automatically resize and move ScreenToGif to fit.
 * **Options**: It opens the [Options](https://github.com/NickeManarin/ScreenToGif/wiki/Help#options) window.
 * **FPS**: The maximum fps of the recording. A range value from 1 to 60 fps. A value of 15 fps means a duration of 66ms for each captured frame.
-* **Width **and **Height**: The size of the recording rectangle. You can resize to fit your needs by typing new values or by dragging the corners of the window.
-* **Discard** (currently hidden): When the recording is paused, this button will appear. As the text says, it will discard the current recording.
+* **Width** and **Height**: The size of the recording rectangle. You can resize to fit your needs by typing new values or by dragging the corners of the window.
+* **Discard** *(currently hidden)* : When the recording is paused, this button will appear. As the text says, it will discard the current recording.
 * **Record**: Uh... Starts the recording? 
 * **Stop**: If there's an active (or paused) recording, clicking this button will open the Editor window with your recording loaded.
 
