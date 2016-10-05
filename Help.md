@@ -26,7 +26,10 @@ From the left to the right:
 * **Record**: Uh... It starts the recording? 
 * **Stop**: If there's an active (or paused) recording, clicking this button will open the Editor window with your recording loaded.
 
-To resize the window, you can drag the borders to all sides, increasing or decreasing the size of the recording.
+A few notes about the screen recorder:
+
+* You can move the window around when recording, this allows you to record multiple parts of your screen.
+* The numeric fields of this app will respond to your mouse scroll wheel, increasing/decreasing by 1. When combining with <kbd>Ctrl</kbd> or <kbd>Shift</kbd> it will increase/decrease by 5 or 10 respectively.
 
 #### Webcam Recorder
 ...
