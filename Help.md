@@ -33,7 +33,8 @@ A few notes about the screen recorder:
 * You cannot resize the recorder window during the recording.
 
 #### Webcam Recorder
-...
+
+As the name suggests, this recorder captures the video feed from your webcam.
 
 #### Board Recorder
 ...
