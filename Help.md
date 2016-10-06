@@ -34,7 +34,12 @@ A few notes about the screen recorder:
 
 #### Webcam Recorder
 
-As the name suggests, this recorder captures the video feed from your webcam.
+[image here]
+
+As the name suggests, this recorder captures the video feed from your webcam. From the left to the right:
+
+* **Back** : It will return to the startup window. This button of not present if you set the Webcam recorder as the startup window.
+* **Options** :
 
 #### Board Recorder
 ...
