@@ -30,6 +30,7 @@ A few notes about the screen recorder:
 
 * You can move the window around when recording, this allows you to record multiple parts of your screen.
 * The numeric fields of this app will respond to your mouse scroll wheel, increasing/decreasing by 1. When combining with <kbd>Ctrl</kbd> or <kbd>Shift</kbd> it will increase/decrease by 5 or 10 respectively.
+* You cannot resize the recorder window during the recording.
 
 #### Webcam Recorder
 ...
