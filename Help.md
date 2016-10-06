@@ -36,10 +36,11 @@ A few notes about the screen recorder:
 
 [image here]
 
-As the name suggests, this recorder captures the video feed from your webcam. From the left to the right:
+As the name suggests, this recorder captures the video feed from your webcam. Here's the list of elements from the left to the right:
 
-* **Back** : It will return to the startup window. This button of not present if you set the Webcam recorder as the startup window.
-* **Options** :
+* **Back**: It will return to the startup window. This button is not present if you set the Webcam recorder as the startup window. The same behavior happens with the other recorders.
+* **Options**: It opens the [Options](https://github.com/NickeManarin/ScreenToGif/wiki/Help#options) window.
+* **Check for video devices**: Checks for Runs the same checkup when loading this window.
 
 #### Board Recorder
 ...
