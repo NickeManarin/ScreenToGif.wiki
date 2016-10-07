@@ -1,7 +1,7 @@
-Welcome to the user guide of ScreenToGif! 
-> This guide applies to versions 2.3 (still not released) or above.
+# User guide of ScreenToGif
+> This guide applies to versions 2.3 (still not released) or above. Also, sorry for my English skills.
 
-### Main objectives
+### What is ScreenToGif?
 
 > First, you need to understand the purpose of ScreenToGif:
 
