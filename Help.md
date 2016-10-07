@@ -46,7 +46,10 @@ As the name suggests, this recorder captures the video feed from your webcam. He
 * **Stop**: If there's an active (or paused) recording, clicking this button will open the Editor window with your recording loaded.
 
 #### Board Recorder
-...
+
+[image here]
+
+It's a recorder with a canvas where you can draw things...
 
 ***
 ### How to edit
