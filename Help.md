@@ -23,7 +23,7 @@ From the left to the right:
 * **FPS**: The maximum fps of the recording. A range value from 1 to 60 fps. A value of 15 fps means a duration of 66ms for each captured frame.
 * **Width** and **Height**: The size of the recording rectangle. You can resize to fit your needs by typing new values or by dragging the corners of the window.
 * **Discard** *(currently hidden)* : When the recording is paused, this button will appear. As the text says, it will discard the current recording.
-* **Record**: Uh... It starts the recording? 
+* **Record**: Uh... It starts/pauses the recording? 
 * **Stop**: If there's an active (or paused) recording, clicking this button will open the Editor window with your recording loaded.
 
 A few notes about the screen recorder:
@@ -41,6 +41,9 @@ As the name suggests, this recorder captures the video feed from your webcam. He
 * **Back**: It will return to the startup window. This button is not present if you set the Webcam recorder as the startup window. The same behavior happens with the other recorders.
 * **Options**: It opens the [Options](https://github.com/NickeManarin/ScreenToGif/wiki/Help#options) window.
 * **Check for video devices**: Checks for Runs the same checkup when loading this window.
+* **Discard** *(currently hidden)* : When the recording is paused, this button will appear. As the text says, it will discard the current recording.
+* **Record**: It starts/pause the recording. 
+* **Stop**: If there's an active (or paused) recording, clicking this button will open the Editor window with your recording loaded.
 
 #### Board Recorder
 ...
