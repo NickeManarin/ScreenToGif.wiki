@@ -1,6 +1,8 @@
 # User guide of ScreenToGif
 > This guide applies to versions 2.3 (still not released) or above. Also, sorry for my English skills.
 
+> #This wiki is currently under construction.
+
 ### What is ScreenToGif?
 
 > First, you need to understand the purpose of ScreenToGif:
@@ -26,7 +28,7 @@ From the left to the right:
 * **Record**: Uh... It starts/pauses the recording? 
 * **Stop**: If there's an active (or paused) recording, clicking this button will open the Editor window with your recording loaded.
 
-A few notes about the screen recorder:
+Notes:
 
 * You can move the window around when recording, this allows you to record multiple parts of your screen.
 * The numeric fields of this app will respond to your mouse scroll wheel, increasing/decreasing by 1. When combining with <kbd>Ctrl</kbd> or <kbd>Shift</kbd> it will increase/decrease by 5 or 10 respectively.
@@ -40,29 +42,43 @@ As the name suggests, this recorder captures the video feed from your webcam. He
 
 * **Back**: It will return to the startup window. This button is not present if you set the Webcam recorder as the startup window. The same behavior happens with the other recorders.
 * **Options**: It opens the [Options](https://github.com/NickeManarin/ScreenToGif/wiki/Help#options) window.
-* **Check for video devices**: Checks for Runs the same checkup when loading this window.
+* **Check for video devices**: Runs the hardware check to find new video devices. The same check for occurs when loading this window.
+* **Video devices**: It shows all of your video devices (like webcams).
 * **Discard** *(currently hidden)* : When the recording is paused, this button will appear. As the text says, it will discard the current recording.
 * **Record**: It starts/pause the recording. 
 * **Stop**: If there's an active (or paused) recording, clicking this button will open the Editor window with your recording loaded.
+
+Notes:
+
+* To increase or decrease the size of the recording, you should resize the window. 
 
 #### Board Recorder
 
 ![Board Recorder](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Board.png)
 
-It's a recorder with a canvas where you can draw things...
+It's a recorder with a canvas where you can draw things. The ink controls are positioned above the canvas.
+
+Notes:
+
+* A
+
 
 ***
 ### How to edit
 
-> This section is currently under construction.
+...
 
 ***
 ### How to save
 
-> This section is currently under construction.
+To save your animation...
 
+***
 ### Other
 
-> This section is currently under construction.
+...
 
+***
 #### Options
+
+...
