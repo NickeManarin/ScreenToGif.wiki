@@ -47,7 +47,7 @@ As the name suggests, this recorder captures the video feed from your webcam. He
 
 #### Board Recorder
 
-[image here]
+![Board Recorder](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Board.png)
 
 It's a recorder with a canvas where you can draw things...
 
