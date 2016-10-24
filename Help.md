@@ -36,7 +36,7 @@ Notes:
 
 #### Webcam Recorder
 
-[image here]
+![Webcam Recorder](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Webcam.png)
 
 As the name suggests, this recorder captures the video feed from your webcam. Here's the list of elements from the left to the right:
 
