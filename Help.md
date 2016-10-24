@@ -42,7 +42,7 @@ As the name suggests, this recorder captures the video feed from your webcam. He
 
 * **Back**: It will return to the startup window. This button is not present if you set the Webcam recorder as the startup window. The same behavior happens with the other recorders.
 * **Options**: It opens the [Options](https://github.com/NickeManarin/ScreenToGif/wiki/Help#options) window.
-* **Check for video devices**: Runs the hardware check to find new video devices. The same check for occurs when loading this window.
+* **Check for video devices**: Runs the hardware check to find new video devices. The same check occurs when loading this window.
 * **Video devices**: It shows all of your video devices (like webcams).
 * **Discard** *(currently hidden)* : When the recording is paused, this button will appear. As the text says, it will discard the current recording.
 * **Record**: It starts/pause the recording. 
