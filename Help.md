@@ -60,7 +60,7 @@ It's a recorder with a canvas where you can draw things. The ink controls are po
 
 Notes:
 
-* A
+* The board recorder will record your drawings automatically. You can disable the auto recorder by holding the <kbd>Ctrl</kbd> key or by clicking on the button.
 
 
 ***
