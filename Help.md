@@ -1,11 +1,6 @@
 # User guide of ScreenToGif
-> This guide applies to versions 2.3 (still not released) or above. Also, sorry for my English skills.
 
-> #This wiki is currently under construction.
-
-### What is ScreenToGif?
-
-> First, you need to understand the purpose of ScreenToGif:
+> #This wiki is currently under construction. Applies to version 2.3 or above (not released yet).
 
 This free tool was (and still is) mainly projected to work as a quick and small screen recorder. If you plan to record hours of fullscreen content, I recommend switching to a more advanced software.
 
