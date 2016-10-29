@@ -1,6 +1,6 @@
 # User guide of ScreenToGif
 
-> #This wiki is currently under construction. Applies to version 2.3 or above (not released yet).
+> #This wiki is currently under construction.
 
 This free tool was (and still is) mainly projected to work as a quick and small screen recorder. If you plan to record hours of fullscreen content, I recommend switching to a more advanced software.
 
@@ -61,7 +61,9 @@ Notes:
 ***
 ### How to edit
 
-...
+![Editor](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Editor%20(Loaded).png)
+
+The editor is the main part of ScreenToGif.
 
 ***
 ### How to save
