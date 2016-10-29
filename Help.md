@@ -51,7 +51,7 @@ Notes:
 
 ![Board Recorder](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Board.png)
 
-It's a recorder with a canvas where you can draw things. The ink controls are positioned above the canvas.
+It's a recorder with a canvas where you can draw things. The ink controls are positioned above the canvas with some options to change the color and size of the tip of the pen.
 
 Notes:
 
@@ -59,14 +59,36 @@ Notes:
 
 
 ***
-### How to edit
+### Editor
 
 ![Editor](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Editor%20(Loaded).png)
 
-The editor is the main part of ScreenToGif.
+The editor is the main part of ScreenToGif. It's composed of four main parts, the ribbon, the viewer, the action sidebar and the frame list (and bottom controls).
+
+#### Ribbon
+![Ribbon](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Ribbon.gif)
+
+The ribbon lets you access all of the editing features of ScreenToGif.
+
+* **File**:
+    1. **New**: All the options to create or load animations.
+    2. **Insert**: Options to insert animations inside the current one. It options the **Insert Frames** window.
+    3. **File**: Where you can save or discard your recording.  
+* **Home**:
+* **Playback**:
+* **Edit**:
+* **Image**:
+* **Statistics**:
+
+
+#### Viewer
+
+#### Action sidebar
+
+#### Frame list
 
 ***
-### How to save
+### Saving your recording
 
 To save your animation...
 
@@ -78,4 +100,4 @@ To save your animation...
 ***
 #### Options
 
-...
+![Options](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Options.PNG)
