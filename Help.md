@@ -75,6 +75,9 @@ The ribbon lets you access all of the editing features of ScreenToGif.
     2. **Insert**: Options to insert animations inside the current one. It options the **Insert Frames** window.
     3. **File**: Where you can save or discard your recording.  
 * **Home**:
+    1. **Action Stack**:
+    2. **Clipboard**:
+    3. **A** 
 * **Playback**:
 * **Edit**:
 * **Image**:
