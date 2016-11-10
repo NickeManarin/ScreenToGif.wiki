@@ -75,12 +75,22 @@ The ribbon lets you access all of the editing features of ScreenToGif.
     2. **Insert**: Options to insert animations inside the current one. It options the **Insert Frames** window.
     3. **File**: Where you can save or discard your recording.  
 * **Home**:
-    1. **Action Stack**:
-    2. **Clipboard**:
-    3. **A** 
+    1. **Action Stack**: Undo, Redo and Reset. 
+    2. **Clipboard**: Copy, Cut and Paste. There's also a small button under the "Cut" button that shows your current clipboard.
+    3. **Zoom**: Zoom controls, fit the image on the view.
+    4. **Select**: Select All, Deselect, Inverse Selection and Go To.
 * **Playback**:
+    1. Playback controls (first, previous, play/pause, next, last). They are also found at the bottom-right corner. 
 * **Edit**:
+    1. **Frames**: 
+    2. **Reordering**:
+    3. **Delay (Duration)**:
 * **Image**:
+    1. **Size and Position**:
+    2. **Text**:
+    3. **Overlay**:
+* **Transitions**:
+    1. **Styles**: Fade (to the next frame or to a specific color) or Slide (to the next frame)
 * **Statistics**:
 
 
