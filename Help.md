@@ -82,17 +82,17 @@ The ribbon lets you access all of the editing features of ScreenToGif.
 * **Playback**:
     1. Playback controls (first, previous, play/pause, next, last). They are also found at the bottom-right corner. 
 * **Edit**:
-    1. **Frames**: 
-    2. **Reordering**:
-    3. **Delay (Duration)**:
+    1. **Frames**: Frame deletion controls.
+    2. **Reordering**: Frame ordering, you can move frames, invert the order, etc.
+    3. **Delay (Duration)**: Allows you to change the duration (delay, time of display) of each selected frame.
 * **Image**:
-    1. **Size and Position**:
-    2. **Text**:
-    3. **Overlay**:
+    1. **Size and Position**: Resize, crop, flip/rotate the frames. Only the flip action will flip the selected frames, the other actions will be applied to all frames.
+    2. **Text**: Text elements, such as Captions, Title Frames and Free Text.
+    3. **Overlay**: Frame overlays, like Free Drawings, Watermark, etc.
 * **Transitions**:
     1. **Styles**: Fade (to the next frame or to a specific color) or Slide (to the next frame)
 * **Statistics**:
-
+    1. **General**: Informations about the current recording.
 
 #### Viewer
 
