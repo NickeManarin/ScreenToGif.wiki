@@ -96,9 +96,17 @@ The ribbon lets you access all of the editing features of ScreenToGif.
 
 #### Viewer
 
+[image here]
+
+The viewer consists of a zoomable control...
+
 #### Action sidebar
 
+[image here]
+
 #### Frame list
+
+[image here]
 
 ***
 ### Saving your recording
