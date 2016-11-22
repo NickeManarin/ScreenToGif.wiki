@@ -79,23 +79,23 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Media or Project** <kbd>Ctrl + O</kbd>: Opens a file picker and gives you the option to load images, videos or a project. Multiple selection enabled, except for projects.
 
     2. **Insert**: Options to insert animations inside the current one. It opens the **Insert Frames** window. 
-        * **Screen Recording** <kbd>Ctrl + Shift + N</kbd>: Opens the screen recorder. When you finish recording, it returns back to the editor to merge the new recording with the **Insert Frames** window. If cancelled, it won't discard your previous animation.
+        * **Screen Recording** <kbd>Ctrl + Shift + N</kbd>: Opens the screen recorder. When you finish recording, it returns back to the editor to merge the new recording with the **Insert Frames** window. 
         * **Webcam Recording** <kbd>Ctrl + Shift + W</kbd>: Opens the webcam recorder. Follows the same behavior as above.
         * **Board Recording** <kbd>Ctrl + Shift + B</kbd>: Opens the board recorder. Follows the same behavior as above.
-        * **Media** <kbd>Ctrl + Shift + O</kbd>:
+        * **Media** <kbd>Ctrl + Shift + O</kbd>: Opens a file picker and gives you the option to insert images or videos to your current animation.
 
     3. **File**: Where you can save or discard your recording. 
-        * **Save as** <kbd>Ctrl + S</kbd>:
-        * **Save as Project** <kbd>Ctrl + Alt + P</kbd>:
-        * **Discard** <kbd>Ctrl + Delete</kbd>:
+        * **Save as** <kbd>Ctrl + S</kbd>: Opens the **Save as** panel.
+        * **Save as Project** <kbd>Ctrl + Alt + P</kbd>: Opens the save dialog to export the current animation as a zip file. (The .stg file format is the same as the zip).
+        * **Discard** <kbd>Ctrl + Delete</kbd>: Discards (deletes from disk) your current animation. It does not interfere with the running encodings.
 
 * **Home**: 🏠
     1. **Action Stack**: Undo, Redo and Reset. 
-        * **Undo** <kbd>Ctrl + Z</kbd>:
-        * **Redo** <kbd>Ctrl + Y</kbd>:
-        * **Reset** <kbd>Ctrl + R</kbd>:
+        * **Undo** <kbd>Ctrl + Z</kbd>: Uh, it undoes the latest changes made to the frame list.
+        * **Redo** <kbd>Ctrl + Y</kbd>: Redoes the latest undid changes of the frame list.
+        * **Reset** <kbd>Ctrl + R</kbd>: Starts over again, the same recording with no changes at all.
 
-    2. **Clipboard**: Copy, Cut and Paste. There's also a small button under the "Cut" button that shows your current clipboard.
+    2. **Clipboard**: Copy, Cut and Paste. There's also a small button under the "Cut" button that shows your current clipboard, called "Show Clipboard".
         * **Copy** <kbd>Ctrl + C</kbd>:
         * **Cut** <kbd>Ctrl + X</kbd>:
         * **Paste** <kbd>Ctrl + V</kbd>:
