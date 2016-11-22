@@ -164,7 +164,7 @@ The ribbon lets you access all of the editing features of ScreenToGif.
 
 #### Viewer
 
-[image here]
+![Viewer](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Viewer.gif)
 
 The viewer consists of a zoomable control that supports *Mouse + Keyboard* interactions:
 
