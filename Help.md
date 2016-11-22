@@ -167,12 +167,16 @@ The ribbon lets you access all of the editing features of ScreenToGif.
 ![Viewer](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Viewer.gif)
 
 The viewer consists of a zoomable control that supports *Mouse + Keyboard* interactions:
-
+    * **Zoom** <kbd>Ctrl + Scroll</kbd>: From 5% to 500%, using the scrollwheel while hovering the viewer to zoom.  
+    * **Seek** <kbd>Scroll</kbd>: Use the scrollwheel while hovering the viewer to seek (navigate among frames).  
 
 #### Action sidebar
 
-[image here]
+There are several panels:
+    * **New Animation**: 
+    * **Save as**:
 
+ 
 #### Frame list
 
 [image here]
