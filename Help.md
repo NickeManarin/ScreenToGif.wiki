@@ -1,11 +1,11 @@
-# User guide of ScreenToGif
+# User guide of ScreenToGif 🎬
 
-> #This wiki is currently under construction.
+> # ⚠️ This wiki is currently under construction. ⚠️
 
 This free tool was (and still is) mainly projected to work as a quick and small screen recorder. If you plan to record hours of fullscreen content, I recommend switching to a more advanced software.
 
 ***
-### Recording
+### Recording 📹
 
 ScreenToGif allows you to record part of your screen with the **[Screen Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#screen-recorder)**, also there's the **[Webcam Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#webcam-recorder)** and the **[Board Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#board-recorder)**.
 
@@ -59,7 +59,7 @@ Notes:
 
 
 ***
-### Editor
+### Editor ✏️
 
 ![Editor](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Editor%20(Loaded).png)
 
