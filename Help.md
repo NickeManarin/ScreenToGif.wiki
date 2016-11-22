@@ -1,6 +1,6 @@
 # User guide of ScreenToGif 🎬
 
-> # ⚠️ This wiki is currently under construction. ⚠️
+> #This wiki is currently under construction. ⚠️
 
 This free tool was (and still is) mainly projected to work as a quick and small screen recorder. If you plan to record hours of fullscreen content, I recommend switching to a more advanced software.
 
