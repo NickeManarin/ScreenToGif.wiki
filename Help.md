@@ -80,15 +80,36 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Screen Recording** <kbd>Ctrl + Shift + N</kbd>:
         * **Webcam Recording** <kbd>Ctrl + Shift + W</kbd>:
         * **Board Recording** <kbd>Ctrl + Shift + B</kbd>:
-        * **Media** <kbd>Ctrl  + Shift+ O</kbd>:
-    3. **File**: Where you can save or discard your recording.  
+        * **Media** <kbd>Ctrl + Shift + O</kbd>:
+    3. **File**: Where you can save or discard your recording. 
+        * **Save as** <kbd>Ctrl + S</kbd>:
+        * **Save as Project** <kbd>Ctrl + Alt + P</kbd>:
+        * **Discard** <kbd>Ctrl + Delete</kbd>:
 * **Home**:
     1. **Action Stack**: Undo, Redo and Reset. 
+        * **Undo** <kbd>Ctrl + Z</kbd>:
+        * **Redo** <kbd>Ctrl + Y</kbd>:
+        * **Reset** <kbd>Ctrl + R</kbd>:
     2. **Clipboard**: Copy, Cut and Paste. There's also a small button under the "Cut" button that shows your current clipboard.
-    3. **Zoom**: Zoom controls, fit the image on the view.
+        * **Copy** <kbd>Ctrl + C</kbd>:
+        * **Cut** <kbd>Ctrl + X</kbd>:
+        * **Paste** <kbd>Ctrl + V</kbd>:
+        * **Show Clipboard**:
+    3. **Zoom**: Zoom controls, fit the image on the view. 
+        * **Set to 100%** <kbd>Alt + 0</kbd>:
+        * **Fit to Window** <kbd>Alt + -</kbd>:
     4. **Select**: Select All, Deselect, Inverse Selection and Go To.
+        * **Select All** <kbd>Ctrl + A</kbd>:
+        * **Go To** <kbd>Ctrl + G</kbd>:
+        * **Inverse** <kbd>Ctrl + I</kbd>:
+        * **Desselect** <kbd>Ctrl + U</kbd>:
 * **Playback**:
     1. Playback controls (first, previous, play/pause, next, last). They are also found at the bottom-right corner. 
+        * **First** <kbd>Home</kbd>:
+        * **Previous** <kbd>PageUp</kbd>:
+        * **Play/Pause** <kbd>Alt + P or Space</kbd>:
+        * **Next** <kbd>PageDown</kbd>:
+        * **Last** <kbd>End</kbd>:
 * **Edit**:
     1. **Frames**: Frame deletion controls.
     2. **Reordering**: Frame ordering, you can move frames, invert the order, etc.
