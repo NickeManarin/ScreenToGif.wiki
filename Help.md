@@ -144,7 +144,7 @@ The ribbon lets you access all of the editing features of ScreenToGif.
     2. **Text**: Text elements, such as Captions, Title Frames and Free Text.
         * **Caption** <kbd>Alt + S</kbd>:
         * **Free Text** <kbd>Alt + F</kbd>:
-        * **Title Frame** <kbd>Alt + T</kbd>:
+        * **Title Frame** <kbd>Alt + T</kbd>: Opens the **Title Frame** panel.
 
     3. **Overlay**: Frame overlays, like Free Drawings, Watermark, etc.
         * **Free Drawing** <kbd>Alt + D</kbd>:
@@ -155,8 +155,8 @@ The ribbon lets you access all of the editing features of ScreenToGif.
 
 * **Transitions**: 🔀
     1. **Styles**: Fade (to the next frame or to a specific color) or Slide (to the next frame).
-        * **Fade** <kbd>Ctrl + Alt + Y</kbd>:
-        * **Slide** <kbd>Ctrl + Alt + T</kbd>:
+        * **Fade** <kbd>Ctrl + Alt + Y</kbd>: You can fade to a specific color or to the next frame. Use the slider to select the length of the transition. You must select one frame to apply this transition.
+        * **Slide** <kbd>Ctrl + Alt + T</kbd>: Slide to the next frame. You must select one frame to apply this transition.
 
 * **Statistics**: ℹ️
     1. **General**: Informations about the current recording.
