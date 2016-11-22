@@ -71,8 +71,16 @@ The editor is the main part of ScreenToGif. It's composed of four main parts, th
 The ribbon lets you access all of the editing features of ScreenToGif.
 
 * **File**:
-    1. **New**: All the options to create or load animations.
-    2. **Insert**: Options to insert animations inside the current one. It options the **Insert Frames** window.
+    1. **New**: All the options to create or load animations. 
+        * **Screen Recording** <kbd>Ctrl + N</kbd>:
+        * **Webcam Recording** <kbd>Ctrl + W</kbd>:
+        * **Board Recording** <kbd>Ctrl + B</kbd>:
+        * **Media** <kbd>Ctrl + O</kbd>:
+    2. **Insert**: Options to insert animations inside the current one. It options the **Insert Frames** window. 
+        * **Screen Recording** <kbd>Ctrl + Shift + N</kbd>:
+        * **Webcam Recording** <kbd>Ctrl + Shift + W</kbd>:
+        * **Board Recording** <kbd>Ctrl + Shift + B</kbd>:
+        * **Media** <kbd>Ctrl  + Shift+ O</kbd>:
     3. **File**: Where you can save or discard your recording.  
 * **Home**:
     1. **Action Stack**: Undo, Redo and Reset. 
