@@ -70,7 +70,7 @@ The editor is the main part of ScreenToGif. It's composed of four main parts, th
 
 The ribbon lets you access all of the editing features of ScreenToGif.
 
-* **File**:
+* **File**: 💾
     1. **New**: All the options to create or load animations. The previous animation is automatically discarded.
         * **Screen Recording** <kbd>Ctrl + N</kbd>: Opens the screen recorder. When you finish recording, it returns back to the editor to load the new frames. If cancelled, it won't discard your previous animation.
         * **Webcam Recording** <kbd>Ctrl + W</kbd>: Opens the webcam recorder. Follows the same behavior as above.
@@ -88,64 +88,77 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Save as** <kbd>Ctrl + S</kbd>:
         * **Save as Project** <kbd>Ctrl + Alt + P</kbd>:
         * **Discard** <kbd>Ctrl + Delete</kbd>:
-* **Home**:
+
+* **Home**: 🏠
     1. **Action Stack**: Undo, Redo and Reset. 
         * **Undo** <kbd>Ctrl + Z</kbd>:
         * **Redo** <kbd>Ctrl + Y</kbd>:
         * **Reset** <kbd>Ctrl + R</kbd>:
+
     2. **Clipboard**: Copy, Cut and Paste. There's also a small button under the "Cut" button that shows your current clipboard.
         * **Copy** <kbd>Ctrl + C</kbd>:
         * **Cut** <kbd>Ctrl + X</kbd>:
         * **Paste** <kbd>Ctrl + V</kbd>:
         * **Show Clipboard**:
+
     3. **Zoom**: Zoom controls, fit the image on the view. 
         * **Set to 100%** <kbd>Alt + 0</kbd>:
         * **Fit to Window** <kbd>Alt + -</kbd>:
+
     4. **Select**: Select All, Deselect, Inverse Selection and Go To.
         * **Select All** <kbd>Ctrl + A</kbd>:
         * **Go To** <kbd>Ctrl + G</kbd>:
         * **Inverse** <kbd>Ctrl + I</kbd>:
         * **Desselect** <kbd>Ctrl + U</kbd>:
-* **Playback**:
+
+* **Playback**: ⏯
     1. Playback controls (first, previous, play/pause, next, last). They are also found at the bottom-right corner. 
         * **First** <kbd>Home</kbd>:
         * **Previous** <kbd>PageUp</kbd>:
         * **Play/Pause** <kbd>Alt + P or Space</kbd>:
         * **Next** <kbd>PageDown</kbd>:
         * **Last** <kbd>End</kbd>:
-* **Edit**:
+
+* **Edit**: ✏️
     1. **Frames**: Frame deletion controls.
         * **Delete** <kbd>Delete</kbd>:
         * **Delete All Previous** <kbd>Alt + Left</kbd>:
         * **Delete All Next** <kbd>Alt + Right</kbd>:
+
     2. **Reordering**: Frame ordering, you can move frames, invert the order, etc.
         * **Reverse** <kbd>Ctrl + Alt + R</kbd>:
         * **Yoyo** <kbd>Ctrl + Y</kbd>:
         * **Move Left** <kbd>Ctrl + Left</kbd>:
         * **Move Right** <kbd>Ctrl + Right</kbd>:
+
     3. **Delay (Duration)**: Allows you to change the duration (delay, time of display) of each selected frame.
         * **Override** <kbd>Alt + O</kbd>:
         * **Increase or Decrease** <kbd>Alt + Y</kbd>:
-* **Image**:
+
+* **Image**: 🖼
     1. **Size and Position**: Resize, crop, flip/rotate the frames. Only the flip action will flip the selected frames, the other actions will be applied to all frames.
         * **Resize** <kbd>Alt + R</kbd>:
         * **Crop** <kbd>Alt + C</kbd>:
         * **Flip/Rotate** <kbd>Alt + L</kbd>:
+
     2. **Text**: Text elements, such as Captions, Title Frames and Free Text.
         * **Caption** <kbd>Alt + S</kbd>:
         * **Free Text** <kbd>Alt + F</kbd>:
         * **Title Frame** <kbd>Alt + T</kbd>:
+
     3. **Overlay**: Frame overlays, like Free Drawings, Watermark, etc.
         * **Free Drawing** <kbd>Alt + D</kbd>:
         * **Progress** <kbd>Alt + P</kbd>:
         * **Watermark** <kbd>Alt + W</kbd>:
         * **Cinemagraph** <kbd>Alt + G</kbd>:
         * **Border** <kbd>Alt + B</kbd>:
-* **Transitions**:
+
+* **Transitions**: 🔀
     1. **Styles**: Fade (to the next frame or to a specific color) or Slide (to the next frame).
         * **Fade** <kbd>Ctrl + Alt + Y</kbd>:
         * **Slide** <kbd>Ctrl + Alt + T</kbd>:
-* **Statistics**:
+
+* **Statistics**: ℹ️
     1. **General**: Informations about the current recording.
     2. **Selected Frame**: Informations about the current frame.
 
