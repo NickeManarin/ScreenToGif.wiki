@@ -173,10 +173,11 @@ The viewer consists of a zoomable control that supports *Mouse + Keyboard* inter
 #### Action sidebar
 
 There are several panels:
-    * **New Animation**: 
-    * **Save as**:
+* **New Animation**: 
+* **Save as**:
+* **Resize**:
+* **Crop**:
 
- 
 #### Frame list
 
 [image here]
