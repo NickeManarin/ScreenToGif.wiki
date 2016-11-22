@@ -112,14 +112,36 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Last** <kbd>End</kbd>:
 * **Edit**:
     1. **Frames**: Frame deletion controls.
+        * **Delete** <kbd>Delete</kbd>:
+        * **Delete All Previous** <kbd>Alt + Left</kbd>:
+        * **Delete All Next** <kbd>Alt + Right</kbd>:
     2. **Reordering**: Frame ordering, you can move frames, invert the order, etc.
+        * **Reverse** <kbd>Ctrl + Alt + R</kbd>:
+        * **Yoyo** <kbd>Ctrl + Y</kbd>:
+        * **Move Left** <kbd>Ctrl + Left</kbd>:
+        * **Move Right** <kbd>Ctrl + Right</kbd>:
     3. **Delay (Duration)**: Allows you to change the duration (delay, time of display) of each selected frame.
+        * **Override** <kbd>Alt + O</kbd>:
+        * **Increase or Decrease** <kbd>Alt + Y</kbd>:
 * **Image**:
     1. **Size and Position**: Resize, crop, flip/rotate the frames. Only the flip action will flip the selected frames, the other actions will be applied to all frames.
+        * **Resize** <kbd>Alt + R</kbd>:
+        * **Crop** <kbd>Alt + C</kbd>:
+        * **Flip/Rotate** <kbd>Alt + L</kbd>:
     2. **Text**: Text elements, such as Captions, Title Frames and Free Text.
+        * **Caption** <kbd>Alt + S</kbd>:
+        * **Free Text** <kbd>Alt + F</kbd>:
+        * **Title Frame** <kbd>Alt + T</kbd>:
     3. **Overlay**: Frame overlays, like Free Drawings, Watermark, etc.
+        * **Free Drawing** <kbd>Alt + D</kbd>:
+        * **Progress** <kbd>Alt + P</kbd>:
+        * **Watermark** <kbd>Alt + W</kbd>:
+        * **Cinemagraph** <kbd>Alt + G</kbd>:
+        * **Border** <kbd>Alt + B</kbd>:
 * **Transitions**:
-    1. **Styles**: Fade (to the next frame or to a specific color) or Slide (to the next frame)
+    1. **Styles**: Fade (to the next frame or to a specific color) or Slide (to the next frame).
+        * **Fade** <kbd>Ctrl + I</kbd>:
+        * **Slide** <kbd>Ctrl + I</kbd>:
 * **Statistics**:
     1. **General**: Informations about the current recording.
 
