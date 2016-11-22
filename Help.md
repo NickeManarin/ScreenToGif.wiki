@@ -148,10 +148,10 @@ The ribbon lets you access all of the editing features of ScreenToGif.
 
     3. **Overlay**: Frame overlays, like Free Drawings, Watermark, etc.
         * **Free Drawing** <kbd>Alt + D</kbd>:
-        * **Progress** <kbd>Alt + P</kbd>:
-        * **Watermark** <kbd>Alt + W</kbd>:
-        * **Cinemagraph** <kbd>Alt + G</kbd>:
-        * **Border** <kbd>Alt + B</kbd>:
+        * **Progress** <kbd>Alt + P</kbd>: 
+        * **Watermark** <kbd>Alt + W</kbd>: Lets you add an image as watermark, setting the position, scale and opacity. You can select multiple frames to apply this feature.
+        * **Cinemagraph** <kbd>Alt + G</kbd>: [What's Cinemagraph?](https://en.wikipedia.org/wiki/Cinemagraph) Use the paint tools to paint on top of the parts of the image that should animate. The unselected parts will stay static (fixed, not changing) using the first frame as base. This action is applied to all frames.
+        * **Border** <kbd>Alt + B</kbd>: Lets you add borders on your animation. You fine tune each side of the border. You can select multiple frames to apply this feature.
 
 * **Transitions**: 🔀
     1. **Styles**: Fade (to the next frame or to a specific color) or Slide (to the next frame).
