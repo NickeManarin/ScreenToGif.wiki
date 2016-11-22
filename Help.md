@@ -79,9 +79,9 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Media or Project** <kbd>Ctrl + O</kbd>: Opens a file picker and gives you the option to load images, videos or a project. Multiple selection enabled, except for projects.
 
     2. **Insert**: Options to insert animations inside the current one. It options the **Insert Frames** window. 
-        * **Screen Recording** <kbd>Ctrl + Shift + N</kbd>:
-        * **Webcam Recording** <kbd>Ctrl + Shift + W</kbd>:
-        * **Board Recording** <kbd>Ctrl + Shift + B</kbd>:
+        * **Screen Recording** <kbd>Ctrl + Shift + N</kbd>: Opens the screen recorder. When you finish recording, it returns back to the editor to merge the new recording with the **Insert Frames** window. If cancelled, it won't discard your previous animation.
+        * **Webcam Recording** <kbd>Ctrl + Shift + W</kbd>: Opens the webcam recorder. Follows the same behavior as above.
+        * **Board Recording** <kbd>Ctrl + Shift + B</kbd>: Opens the board recorder. Follows the same behavior as above.
         * **Media** <kbd>Ctrl + Shift + O</kbd>:
 
     3. **File**: Where you can save or discard your recording. 
