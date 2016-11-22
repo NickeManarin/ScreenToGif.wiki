@@ -140,16 +140,18 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Border** <kbd>Alt + B</kbd>:
 * **Transitions**:
     1. **Styles**: Fade (to the next frame or to a specific color) or Slide (to the next frame).
-        * **Fade** <kbd>Ctrl + I</kbd>:
-        * **Slide** <kbd>Ctrl + I</kbd>:
+        * **Fade** <kbd>Ctrl + Alt + Y</kbd>:
+        * **Slide** <kbd>Ctrl + Alt + T</kbd>:
 * **Statistics**:
     1. **General**: Informations about the current recording.
+    2. **Selected Frame**: Informations about the current frame.
 
 #### Viewer
 
 [image here]
 
-The viewer consists of a zoomable control...
+The viewer consists of a zoomable control that supports *Mouse + Keyboard* interactions:
+
 
 #### Action sidebar
 
