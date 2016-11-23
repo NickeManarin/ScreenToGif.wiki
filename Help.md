@@ -98,7 +98,7 @@ The ribbon lets you access all of the editing features of ScreenToGif.
     2. **Clipboard**: Copy, Cut and Paste. There's also a small button under the "Cut" button that shows your current clipboard, called "Show Clipboard".
         * **Copy** <kbd>Ctrl + C</kbd>: Copies all selected frames into the clipboard. It opens the **Clipboard panel** as soon as you copy. Also, it selects the latest copied frames as the active clipboard entry.
         * **Cut** <kbd>Ctrl + X</kbd>: Same as above, except that it removes the selected frames from the frame list.
-        * **Paste** <kbd>Ctrl + V</kbd>: Gets the current active clipboard entry and inserts on before or after the selected frame on the list. You can configure the paste behavior on the **Clipboard panel**.
+        * **Paste** <kbd>Ctrl + V</kbd>: Gets the current active clipboard entry and inserts them before or after the selected frame on the list. You can configure the paste behavior on the **Clipboard panel**.
         * **Show Clipboard**: Opens the **Clipboard panel**.
 
     3. **Zoom**: Zoom controls, fit the image on the view. 
