@@ -102,34 +102,34 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Show Clipboard**: Opens the **Clipboard panel**.
 
     3. **Zoom**: Zoom controls, fit the image on the view. 
-        * **Set to 100%** <kbd>Alt + 0</kbd>:
-        * **Fit to Window** <kbd>Alt + -</kbd>:
+        * **Set to 100%** <kbd>Alt + 0</kbd>: Sets the zoom to 100%.
+        * **Fit to Window** <kbd>Alt + -</kbd>: Adjusts the zom to fit the image on the viewer.
 
     4. **Select**: Select All, Deselect, Inverse Selection and Go To.
-        * **Select All** <kbd>Ctrl + A</kbd>:
-        * **Go To** <kbd>Ctrl + G</kbd>:
-        * **Inverse** <kbd>Ctrl + I</kbd>:
-        * **Desselect** <kbd>Ctrl + U</kbd>:
+        * **Select All** <kbd>Ctrl + A</kbd>: Select all frames.
+        * **Go To** <kbd>Ctrl + G</kbd>: Opens the **Go To** window and lets you seek to a specific frame. You should insert the frame number.
+        * **Inverse** <kbd>Ctrl + I</kbd>: Removes the selection of the currently selected frames and selects the others (that were not selected).
+        * **Desselect** <kbd>Ctrl + U</kbd>: Removes the selection of the currently selected frames.
 
 * **Playback**: ⏯
     1. Playback controls (first, previous, play/pause, next, last). They are also found at the bottom-right corner. 
-        * **First** <kbd>Home</kbd>:
-        * **Previous** <kbd>PageUp</kbd>:
-        * **Play/Pause** <kbd>Alt + P or Space</kbd>:
-        * **Next** <kbd>PageDown</kbd>:
-        * **Last** <kbd>End</kbd>:
+        * **First** <kbd>Home</kbd>: Seeks to the first frame.
+        * **Previous** <kbd>PageUp</kbd>: Seeks to the previous frame.
+        * **Play/Pause** <kbd>Alt + P or Space</kbd>: Starts or pauses the preview.
+        * **Next** <kbd>PageDown</kbd>: Seeks to the next frame.
+        * **Last** <kbd>End</kbd>: Seeks to the last frame.
 
 * **Edit**: ✏️
     1. **Frames**: Frame deletion controls.
-        * **Delete** <kbd>Delete</kbd>:
-        * **Delete All Previous** <kbd>Alt + Left</kbd>:
-        * **Delete All Next** <kbd>Alt + Right</kbd>:
+        * **Delete** <kbd>Delete</kbd>: Deletes all selected frames. Gives you a warning when deleting all frames.
+        * **Delete All Previous** <kbd>Alt + Left</kbd>: Deletes all previous frames, before the selected frame. For example, you select frame number 9, the frames 0-8 will be deleted.
+        * **Delete All Next** <kbd>Alt + Right</kbd>: Deletes all next frames, after the selected frame. For example, you select frame number 9, the frames 10-15 will be deleted.
 
     2. **Reordering**: Frame ordering, you can move frames, invert the order, etc.
-        * **Reverse** <kbd>Ctrl + Alt + R</kbd>:
-        * **Yoyo** <kbd>Ctrl + Y</kbd>:
-        * **Move Left** <kbd>Ctrl + Left</kbd>:
-        * **Move Right** <kbd>Ctrl + Right</kbd>:
+        * **Reverse** <kbd>Ctrl + Alt + R</kbd>: Reverses the order of the frame list. The first frame becomes the last one.
+        * **Yoyo** <kbd>Ctrl + Y</kbd>: Adds the yoyo effect to the frame list. This effect is basically: **Normal order** + **Reversed order**.
+        * **Move Left** <kbd>Ctrl + Shift + Left</kbd>: Move the selected frames to the previous position on the list. The frame at the first position will be moved to the last position.
+        * **Move Right** <kbd>Ctrl + Shift + Right</kbd>: Move the selected frames to the next position on the list. The frame at the last position will be moved to the first position.
 
     3. **Delay (Duration)**: Allows you to change the duration (delay, time of display) of each selected frame.
         * **Override** <kbd>Alt + O</kbd>:
