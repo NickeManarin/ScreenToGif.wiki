@@ -184,10 +184,13 @@ Lets you create a new blank animation.
 
 ##### **Save as**:  
 * Gif:  
+![Save As Gif](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif.png)  
+There's three encoders: ScreenToGif, Legacy and System.  
 
-![Save As Gif](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif.png)
-![Save As Gif - Options](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif%20Options.png)
-![Save As - File](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20File.png)
+![Save As Gif - Options](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif%20Options.png)  
+Gif options...  
+
+![Save As - File](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20File.png)  
 
 * Video:  
         [image here]
