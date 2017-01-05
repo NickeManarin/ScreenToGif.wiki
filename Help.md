@@ -183,12 +183,13 @@ Lets you create a new blank animation.
 * **Color**: The desired background color of the new animation.
 
 ##### **Save as**:  
-    1. Gif:  
-        [image here]
-        * **Encoder**:
-        * **Gif Options**:
+* Gif:  
 
-    2. Video:  
+![Save As Gif](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif.png)
+![Save As Gif - Options](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif%20Options.png)
+![Save As - File](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20File.png)
+
+* Video:  
         [image here]
         * **Encoder**:
         * **Video Options**:
