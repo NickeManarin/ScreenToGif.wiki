@@ -132,26 +132,26 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Move Right** <kbd>Ctrl + Shift + Right</kbd>: Move the selected frames to the next position on the list. The frame at the last position will be moved to the first position.
 
     3. **Delay (Duration)**: Allows you to change the duration (delay, time of display) of each selected frame.
-        * **Override** <kbd>Alt + O</kbd>: Opens the **Override Delay** panel
-        * **Increase or Decrease** <kbd>Alt + Y</kbd>: Opens the **Increase or Decrease Delay** panel
+        * **Override** <kbd>Alt + O</kbd>: Opens the **Override Delay** panel.
+        * **Increase or Decrease** <kbd>Alt + Y</kbd>: Opens the **Increase or Decrease Delay** panel.
 
 * **Image**: 🖼
     1. **Size and Position**: Resize, crop, flip/rotate the frames. Only the flip action will flip the selected frames, the other actions will be applied to all frames.
-        * **Resize** <kbd>Alt + R</kbd>: Opens the **Resize** panel
-        * **Crop** <kbd>Alt + C</kbd>: Opens the **Crop** panel
-        * **Flip/Rotate** <kbd>Alt + L</kbd>: Opens the **Flip/Rotate** panel
+        * **Resize** <kbd>Alt + R</kbd>: Opens the **Resize** panel.
+        * **Crop** <kbd>Alt + C</kbd>: Opens the **Crop** panel.
+        * **Flip/Rotate** <kbd>Alt + L</kbd>: Opens the **Flip/Rotate** panel.
 
     2. **Text**: Text elements, such as Captions, Title Frames and Free Text.
-        * **Caption** <kbd>Alt + S</kbd>: Opens the **Caption** panel
-        * **Free Text** <kbd>Alt + F</kbd>: Opens the **Free Text** panel
+        * **Caption** <kbd>Alt + S</kbd>: Opens the **Caption** panel.
+        * **Free Text** <kbd>Alt + F</kbd>: Opens the **Free Text** panel.
         * **Title Frame** <kbd>Alt + T</kbd>: Opens the **Title Frame** panel.
 
     3. **Overlay**: Frame overlays, like Free Drawings, Watermark, etc.
-        * **Free Drawing** <kbd>Alt + D</kbd>: Opens the **Free Drawing** panel
-        * **Progress** <kbd>Alt + P</kbd>: Opens the **Progress** panel
-        * **Watermark** <kbd>Alt + W</kbd>: Lets you add an image as watermark, setting the position, scale and opacity. You can select multiple frames to apply this feature.
-        * **Cinemagraph** <kbd>Alt + G</kbd>: [What's Cinemagraph?](https://en.wikipedia.org/wiki/Cinemagraph) Use the paint tools to paint on top of the parts of the image that should animate. The unselected parts will stay static (fixed, not changing) using the first frame as base. This action is applied to all frames.
-        * **Border** <kbd>Alt + B</kbd>: Lets you add borders on your animation. You can fine tune each side of the border. You can select multiple frames to apply this feature.
+        * **Free Drawing** <kbd>Alt + D</kbd>: Opens the **Free Drawing** panel.
+        * **Progress** <kbd>Alt + P</kbd>: Opens the **Progress** panel.
+        * **Watermark** <kbd>Alt + W</kbd>: Lets you add an image as watermark, setting the position, scale and opacity. You can select multiple frames to apply this feature. Opens the **Watermark** panel.
+        * **Cinemagraph** <kbd>Alt + G</kbd>: [What's Cinemagraph?](https://en.wikipedia.org/wiki/Cinemagraph) Use the paint tools to paint on top of the parts of the image that should animate. The unselected parts will stay static (fixed, not changing) using the first frame as base. This action is applied to all frames. Opens the **Cinemagraph** panel.
+        * **Border** <kbd>Alt + B</kbd>: Lets you add borders on your animation. You can fine tune each side of the border. You can select multiple frames to apply this feature. Opens the **Border** panel.
 
 * **Transitions**: 🔀
     1. **Styles**: Fade (to the next frame or to a specific color) or Slide (to the next frame).
@@ -195,6 +195,9 @@ There are several panels:
 
 * **Resize**:
 * **Crop**:
+* **Free Drawing**:
+* **Watermark**:
+* **Cinemagraph**:
 
 #### Frame list
 
