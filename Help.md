@@ -175,7 +175,8 @@ The viewer consists of a zoomable control that supports *Mouse + Keyboard* inter
 The action sidebar holds several panels:
 
 ##### **New Animation**:  
-    ![Panel - New Animation](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20New%20Animation.PNG)
+
+![Panel - New Animation](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20New%20Animation.PNG)
 
     Lets you create a new blank animation:
     1. **Width** and **Height**: The desired width and height of the new animation.
