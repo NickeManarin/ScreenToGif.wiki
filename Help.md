@@ -178,9 +178,21 @@ There are several panels:
 
     Lets you create a new blank animation:
     1. **Width** and **Height**: The desired width and height of the new animation.
-    2. **Background**: The desired background color of the new animation.
+    2. **Color**: The desired background color of the new animation.
 
-* **Save as**:
+* **Save as**:  
+    1. Gif:  
+        [image here]
+        * **Encoder**:
+        * **Gif Options**:
+
+    2. Video:  
+        [image here]
+        * **Encoder**:
+        * **Video Options**:
+
+
+
 * **Resize**:
 * **Crop**:
 
