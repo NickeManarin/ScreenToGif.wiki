@@ -2,7 +2,7 @@
 
 > #This wiki is currently under construction. ⚠️
 
-This free tool was (and still is) mainly projected to work as a quick and small screen recorder. If you plan to record hours of fullscreen content, I recommend switching to a more advanced software.
+This free tool was (and still is) mainly projected to work as a quick and small screen recorder. If you plan to record hours of fullscreen content, I recommend switching to more advanced software.
 
 ***
 ### Recording 📹
@@ -16,11 +16,11 @@ The screen recorder is composed of a hollow window with the main controls on the
 From the left to the right:
 
 * **Snap to Window**: Click, drag and drop on top of a window to automatically resize and move ScreenToGif to fit.
-* **Options**: It opens the [Options](https://github.com/NickeManarin/ScreenToGif/wiki/Help#options) window.
-* **FPS**: The maximum fps of the recording. A range value from 1 to 60 fps. A value of 15 fps means a duration of 66ms for each captured frame.
+* **Options**: Opens the [Options](https://github.com/NickeManarin/ScreenToGif/wiki/Help#options) window.
+* **FPS**: The maximum frames-per-second (fps) of the recording. A range value from 1 to 60 fps. A value of 15 fps means a duration of 66ms for each captured frame.
 * **Width** and **Height**: The size of the recording rectangle. You can resize to fit your needs by typing new values or by dragging the corners of the window.
 * **Discard** *(currently hidden)* : When the recording is paused, this button will appear. As the text says, it will discard the current recording.
-* **Record**: Uh... It starts/pauses the recording? 
+* **Record/Pause**: Uh... Starts/pauses the recording? 
 * **Stop**: If there's an active (or paused) recording, clicking this button will open the Editor window with your recording loaded.
 
 Notes:
@@ -35,12 +35,12 @@ Notes:
 
 As the name suggests, this recorder captures the video feed from your webcam. Here's the list of elements from the left to the right:
 
-* **Back**: It will return to the startup window. This button is not present if you set the Webcam recorder as the startup window. The same behavior happens with the other recorders.
-* **Options**: It opens the [Options](https://github.com/NickeManarin/ScreenToGif/wiki/Help#options) window.
+* **Back**: Returns to the startup window. This button is not present if you set the Webcam recorder as the startup window. The same behavior happens with the other recorders.
+* **Options**: Opens the [Options](https://github.com/NickeManarin/ScreenToGif/wiki/Help#options) window.
 * **Check for video devices**: Runs the hardware check to find new video devices. The same check occurs when loading this window.
-* **Video devices**: It shows all of your video devices (like webcams).
+* **Video devices**: Shows all of your video devices (like webcams).
 * **Discard** *(currently hidden)* : When the recording is paused, this button will appear. As the text says, it will discard the current recording.
-* **Record**: It starts/pause the recording. 
+* **Record**: Starts/pause the recording. 
 * **Stop**: If there's an active (or paused) recording, clicking this button will open the Editor window with your recording loaded.
 
 Notes:
@@ -82,7 +82,7 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Screen Recording** <kbd>Ctrl + Shift + N</kbd>: Opens the screen recorder. When you finish recording, it returns back to the editor to merge the new recording with the **Insert Frames** window. 
         * **Webcam Recording** <kbd>Ctrl + Shift + W</kbd>: Opens the webcam recorder. Follows the same behavior as above.
         * **Board Recording** <kbd>Ctrl + Shift + B</kbd>: Opens the board recorder. Follows the same behavior as above.
-        * **Media** <kbd>Ctrl + Shift + O</kbd>: Opens a file picker and gives you the option to insert images or videos to your current animation.
+        * **Media** <kbd>Ctrl + Shift + O</kbd>: Opens a file picker and gives you the option to insert images or videos into your current animation.
 
     3. **File**: Where you can save or discard your recording. 
         * **Save as** <kbd>Ctrl + S</kbd>: Opens the **Save as** panel.
@@ -98,18 +98,18 @@ The ribbon lets you access all of the editing features of ScreenToGif.
     2. **Clipboard**: Copy, Cut and Paste. There's also a small button under the "Cut" button that shows your current clipboard, called "Show Clipboard".
         * **Copy** <kbd>Ctrl + C</kbd>: Copies all selected frames into the clipboard. It opens the **Clipboard panel** as soon as you copy. Also, it selects the latest copied frames as the active clipboard entry.
         * **Cut** <kbd>Ctrl + X</kbd>: Same as above, except that it removes the selected frames from the frame list.
-        * **Paste** <kbd>Ctrl + V</kbd>: Gets the current active clipboard entry and inserts them before or after the selected frame on the list. You can configure the paste behavior on the **Clipboard panel**.
+        * **Paste** <kbd>Ctrl + V</kbd>: Gets the current active clipboard entry and inserts the frames before or after the selected frame on the list. You can configure the paste behavior on the **Clipboard panel**.
         * **Show Clipboard**: Opens the **Clipboard panel**.
 
     3. **Zoom**: Zoom controls, fit the image on the view. 
         * **Set to 100%** <kbd>Alt + 0</kbd>: Sets the zoom to 100%.
-        * **Fit to Window** <kbd>Alt + -</kbd>: Adjusts the zom to fit the image on the viewer.
+        * **Fit to Window** <kbd>Alt + -</kbd>: Adjusts the zoom to fit the image on the viewer.
 
     4. **Select**: Select All, Deselect, Inverse Selection and Go To.
         * **Select All** <kbd>Ctrl + A</kbd>: Select all frames.
         * **Go To** <kbd>Ctrl + G</kbd>: Opens the **Go To** window and lets you seek to a specific frame. You should insert the frame number.
         * **Inverse** <kbd>Ctrl + I</kbd>: Removes the selection of the currently selected frames and selects the others (that were not selected).
-        * **Desselect** <kbd>Ctrl + U</kbd>: Removes the selection of the currently selected frames.
+        * **Deselect** <kbd>Ctrl + U</kbd>: Removes the selection of the currently selected frames.
 
 * **Playback**: ⏯
     1. Playback controls (first, previous, play/pause, next, last). They are also found at the bottom-right corner. 
@@ -136,7 +136,7 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Increase or Decrease** <kbd>Alt + Y</kbd>: Opens the **Increase or Decrease Delay** panel.
 
 * **Image**: 🖼
-    1. **Size and Position**: Resize, crop, flip/rotate the frames. Only the flip action will flip the selected frames, the other actions will be applied to all frames.
+    1. **Size and Position**: Resize, crop, flip/rotate the frames. The flip action will only flip the selected frames, the other actions will be applied to all frames.
         * **Resize** <kbd>Alt + R</kbd>: Opens the **Resize** panel.
         * **Crop** <kbd>Alt + C</kbd>: Opens the **Crop** panel.
         * **Flip/Rotate** <kbd>Alt + L</kbd>: Opens the **Flip/Rotate** panel.
@@ -159,8 +159,8 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Slide** <kbd>Ctrl + Alt + T</kbd>: Slide to the next frame. You must select one frame to apply this transition.
 
 * **Statistics**: ℹ️
-    1. **General**: Informations about the current recording.
-    2. **Selected Frame**: Informations about the current frame.
+    1. **General**: Information about the current recording.
+    2. **Selected Frame**: Information about the current frame.
 
 #### Viewer
 
