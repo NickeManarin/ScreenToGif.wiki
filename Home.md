@@ -3,3 +3,5 @@
 
 ![Help](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/stylesheets/Help.png)  
 ## [[How to use ScreenToGif|Help]] 
+
+## [[Known issues|Known-Issues]] 
