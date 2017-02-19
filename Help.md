@@ -7,10 +7,12 @@ This free tool was (and still is) mainly projected to work as a quick and small 
 ***
 ### Recording 📹
 
+![Startup](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Startup.png)
+
 ScreenToGif allows you to record part of your screen with the **[Screen Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#screen-recorder)**, also there's the **[Webcam Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#webcam-recorder)** and the **[Board Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#board-recorder)**.
 
 #### Screen Recorder
-![Screen recorder window](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Recorder.png)
+![Screen recorder window](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Recorder.png)
 
 The screen recorder is composed of a hollow window with the main controls on the bottom.
 From the left to the right:
@@ -31,7 +33,7 @@ Notes:
 
 #### Webcam Recorder
 
-![Webcam Recorder](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Webcam.png)
+![Webcam Recorder](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Webcam.png)
 
 As the name suggests, this recorder captures the video feed from your webcam. Here's the list of elements from the left to the right:
 
@@ -49,7 +51,7 @@ Notes:
 
 #### Board Recorder
 
-![Board Recorder](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Board.png)
+![Board Recorder](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Board.png)
 
 It's a recorder with a canvas where you can draw things. The ink controls are positioned above the canvas with some options to change the color and size of the tip of the pen.
 
@@ -61,12 +63,12 @@ Notes:
 ***
 ### Editor ✏️
 
-![Editor](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Editor%20(Loaded).png)
+![Editor](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Editor.png)
 
 The editor is the main part of ScreenToGif. It's composed of four main parts, the ribbon, the viewer, the action sidebar and the frame list (and bottom controls).
 
 #### Ribbon
-![Ribbon](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Ribbon.gif)
+![Ribbon](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Ribbon.gif)
 
 The ribbon lets you access all of the editing features of ScreenToGif.
 
@@ -164,7 +166,7 @@ The ribbon lets you access all of the editing features of ScreenToGif.
 
 #### Viewer
 
-![Viewer](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Viewer.gif)
+![Viewer](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Viewer.gif)
 
 The viewer consists of a zoomable control that supports *Mouse + Keyboard* interactions:  
 * **Zoom** <kbd>Ctrl + Scroll</kbd>: From 5% to 500%, using the scrollwheel while hovering the viewer to zoom.  
@@ -222,4 +224,4 @@ To save your animation...
 ***
 #### Options
 
-![Options](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Options.PNG)
+![Options](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Options.png)
