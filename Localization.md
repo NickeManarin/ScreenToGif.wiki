@@ -8,7 +8,7 @@ There's two ways to translate the texts of this app. I recommend using the **Scr
 
 ## Requirements
 
-1. Acquire the **Translator** here. [Not yet available, wait a bit]
+1. Download the [**Translator** from here.](https://github.com/NickeManarin/ScreenToGif/releases/download/2.5/ScreenToGif.Translator.zip)
 2. Internet connection, because it loads the resources from this project.
 
 ## Translating
