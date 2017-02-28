@@ -21,7 +21,7 @@ If you choose to select a language from the list, you must click the **Refresh**
 
 If you open a translation file from your computer, the app will recognize the language by the identifier on the name, such as *StringResources.en.xaml* recognized as English.
 
-# Using the old way (with a text editor, note recommended):
+# Using the old way (not recommended):
 
 ## Requirements
 
