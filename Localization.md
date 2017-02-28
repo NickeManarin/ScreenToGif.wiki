@@ -2,6 +2,27 @@
 
 _First thing, check if the translation isn't already done! Or up to date._ 
 
+There's two ways to translate the texts of this app. I recommend using the **ScreenToGif Translator** tool, but you can use a standard text editor too.
+
+# Using the translator tool:
+
+## Requirements
+
+1. Acquire the **Translator** here. [Not yet available, wait a bit]
+2. Internet connection, because it loads the resources from this project.
+
+## Translating
+
+![Translator](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Translator.png)
+
+The translation process is very basic, you can select a language of the list (at the top of the screen) or a open a translation by using the **Open** button.
+
+If you choose to select a language from the list, you must click the **Refresh** button (top right) to load the table with the texts to translate. If the selected language was translated previously, it will be loaded into the table (as shown by the picture above, with Brazilian-Portuguese selected).
+
+If you open a translation file from your computer, the app will recognize the language by the identifier on the name, such as *StringResources.en.xaml* recognized as English.
+
+# Using the old way (with a text editor, note recommended):
+
 ## Requirements
 
 1. A **text editor** or maybe **Visual Studio**.
@@ -38,17 +59,19 @@ Simple, name like (replace with your LCID):
 
 **StringResources.**pt-BR**.xaml**
 
-## Testing
+# Testing
 
 You can test your translations by using the importer.
 
-Go to **Options **> **Language **> Bottom of the page, **Import ** and import your custom `xaml` file. 
+Go to **Options** > **Language** > Bottom of the page, **Import** and import your custom `xaml` file. 
 
 The resource that is located at the last position (bottom) of the resource list will be used as the main source for the strings. 
 
 _There's a fallback mechanism, if one resource is not found within the last resource, it will search inside the previous._
 
-## After it's done
+_Also, there's a problem with this feature, special characters such as **NewLine**: (&amp;#x0d;) may not appear correctly, but they will after I release your translation with the app._
 
-* You can send the `xaml` file as attachment to [nicke@outlook.com.br](malito:nicke@outlook.com.br).
+# After it's done
+
+* You can send the `xaml` file as attachment to [nicke@outlook.com.br](malito:nicke@outlook.com.br). Don't forget to provide your name or nickname.
 * Or make a pull request using Git.
