@@ -1,8 +1,8 @@
 ### Known bugs:
 
 ♠ OutOfMemory exception when importing videos.  
-♠ The crop feature fails when cropping a board recording (with high DPI).  
-♠ Exception when waking the computer from sleep while the editor is open.  
+♠ '{DependencyProperty.UnsetValue}' is not a valid value for property 'FocusVisualStyle' when opening a ComboBox. **Please, help me find how exactly this bug is happening.**
+♠ Error while applying any feature. It will say something like "Value cannot be null.". **Again, please help me find how this could happen.*
 
 #### Experimental features  
 
