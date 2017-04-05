@@ -78,7 +78,6 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Webcam Recording** <kbd>Ctrl + W</kbd>: Opens the webcam recorder. Follows the same behavior as above.
         * **Board Recording** <kbd>Ctrl + B</kbd>: Opens the board recorder (sketchboard). Follows the same behavior as above.
         * **Blank Animation** <kbd>Ctrl + Alt + A</kbd>: Opens the **[New Animation](https://github.com/NickeManarin/ScreenToGif/wiki/Help#new-animation)** panel.
-        * **Media or Project** <kbd>Ctrl + O</kbd>: Opens a file picker and gives you the option to load images, videos or a project. Multiple selection enabled, except for projects.
 
     2. **Insert**: Options to insert animations inside the current one. It opens the **Insert Frames** window. 
         * **Screen Recording** <kbd>Ctrl + Shift + N</kbd>: Opens the screen recorder. When you finish recording, it returns back to the editor to merge the new recording with the **Insert Frames** window. 
@@ -88,7 +87,8 @@ The ribbon lets you access all of the editing features of ScreenToGif.
 
     3. **File**: Where you can save or discard your recording. 
         * **Save as** <kbd>Ctrl + S</kbd>: Opens the **Save as** panel.
-        * **Save as Project** <kbd>Ctrl + Alt + P</kbd>: Opens the save dialog to export the current animation as a zip file. (The .stg file format is the same as the zip).
+        * **Load** <kbd>Ctrl + O</kbd>: Lets you load media or project into a new project.
+        * **Recent Projects** <kbd>Ctrl + L</kbd>: Opens the **Recent Projects** panel, where you can load any recent projects that were not discarded.
         * **Discard** <kbd>Ctrl + Delete</kbd>: Discards (deletes from disk) your current animation. It does not interfere with the running encodings.
 
 * **Home**: 🏠
@@ -126,6 +126,7 @@ The ribbon lets you access all of the editing features of ScreenToGif.
         * **Delete** <kbd>Delete</kbd>: Deletes all selected frames. Gives you a warning when deleting all frames.
         * **Delete All Previous** <kbd>Alt + Left</kbd>: Deletes all previous frames, before the selected frame. For example, you select frame number 9, the frames 0-8 will be deleted.
         * **Delete All Next** <kbd>Alt + Right</kbd>: Deletes all next frames, after the selected frame. For example, you select frame number 9, the frames 10-15 will be deleted.
+        * **Reduce Frame Count** <kbd>Ctrl + Shift + Delete</kbd>: Removes N frames after every M frames, without counting the removed ones. With this feature you can reduce the framerate.
 
     2. **Reordering**: Frame ordering, you can move frames, invert the order, etc.
         * **Reverse** <kbd>Ctrl + Alt + R</kbd>: Reverses the order of the frame list. The first frame becomes the last one.
