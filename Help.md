@@ -185,28 +185,35 @@ Lets you create a new project, by creating an empty frame with the desired size 
     1. **Width** and **Height**: The desired width and height of the new animation.  
     2. **Color**: The desired background color of the new animation.
 
-* **Save as**:  
-    1. Gif:  
+* **Save as**: 💾  
+Lets you save you animation as a Gif, video, project or separated images.
+
+    1. **Gif**:  
         ![Save As Gif](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif.png)  
-        There's three encoders: ScreenToGif, Legacy and System.  
+        There's three encoders available: V2, V1 and System. *System* uses a default palette, very fast, but not so pretty. *V1* uses a neural quantizer to calculate the colors. *V2* uses a more simple algorithm that gets the most used colors, not suitable to frames with more than 256 colors.
 
-![Save As Gif - Options](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif%20Options.png)  
-Gif options...  
+        ![Save As Gif - Options](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif%20Options.png)  
+        Gif options...  
 
-![Save As - File](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20File.png)  
+        ![Save As - File](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20File.png)  
 
-* Video:  
+    2. **Video**  
         [image here]  
+
         * **Encoder**:
         * **Video Options**:
 
 
 
-##### **Resize**:
-##### **Crop**:
-##### **Free Drawing**:
-##### **Watermark**:
-##### **Cinemagraph**:
+* **Resize**:  
+
+* **Crop**:  
+
+* **Free Drawing**:  
+
+* **Watermark**:  
+
+* **Cinemagraph**:  
 
 #### Frame list
 
