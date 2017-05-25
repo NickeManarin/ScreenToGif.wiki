@@ -175,20 +175,20 @@ The viewer consists of a zoomable control that supports *Mouse + Keyboard* inter
 
 #### Action sidebar
 
-The action sidebar holds several panels:
+The action sidebar is a panel that appears to the left of the **[Editor](https://github.com/NickeManarin/ScreenToGif/wiki/Help#editor)**, only for a certain amount of actions, such as:  
 
-##### **New Animation**:  
-Lets you create a new blank animation. 
+* **New Animation**: 🆕  
+Lets you create a new project, by creating an empty frame with the desired size and color.  
 
-![Panel - New Animation](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20New%20Animation.PNG)
+    ![Panel - New Animation](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20New%20Animation.PNG)  
 
-* **Width** and **Height**: The desired width and height of the new animation.  
-* **Color**: The desired background color of the new animation.
+    1. **Width** and **Height**: The desired width and height of the new animation.  
+    2. **Color**: The desired background color of the new animation.
 
-##### **Save as**:  
-* Gif:  
-![Save As Gif](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif.png)  
-There's three encoders: ScreenToGif, Legacy and System.  
+* **Save as**:  
+    1. Gif:  
+        ![Save As Gif](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif.png)  
+        There's three encoders: ScreenToGif, Legacy and System.  
 
 ![Save As Gif - Options](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20Gif%20Options.png)  
 Gif options...  
@@ -196,7 +196,7 @@ Gif options...
 ![Save As - File](https://github.com/NickeManarin/ScreenToGif/blob/gh-pages/Wiki/Panel%20-%20Save%20As%20-%20File.png)  
 
 * Video:  
-        [image here]
+        [image here]  
         * **Encoder**:
         * **Video Options**:
 
