@@ -2,6 +2,7 @@
 
 ♠ OutOfMemory exception when importing videos.  
 ♠ '{DependencyProperty.UnsetValue}' is not a valid value for property 'FocusVisualStyle' when opening a ComboBox. **Please, help me find how exactly this can be triggered.**  
+♠ The Insert window does not respect the image DPI.  
 
 #### Experimental features  
 
