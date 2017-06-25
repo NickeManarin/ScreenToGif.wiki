@@ -74,4 +74,7 @@ _Also, there's a problem with this feature, special characters such as **NewLine
 # After it's done
 
 * You can send the `xaml` file as attachment to [nicke@outlook.com.br](malito:nicke@outlook.com.br). Don't forget to provide your name or nickname.
-* Or make a pull request using Git.
+* Or make a pull request (PR) using Git:
+    1. [Create a fork](https://help.github.com/articles/fork-a-repo/) of ScreenToGif.
+    2. Add your new or updated translation to the forked project (you can visit your forked project web page and simply upload the file to the folder ScreenToGif/Resources/Localization).
+    3. [Create a pull request with your changes.](https://help.github.com/articles/creating-a-pull-request/)
