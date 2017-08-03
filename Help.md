@@ -206,6 +206,7 @@ file with the information about the project.
 
 * **Resize**:  
 ![Resize](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Resize.png?raw=true)  
+Lets you resize all the frames of the project. One of the most effective ways to reduce the output file size is to decrease the resolution of the frames.
 
 * **Crop**:  
 ![Crop](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Crop.png?raw=true)  
@@ -238,7 +239,7 @@ To save your animation...
 
 ## FAQ
 
-### When starting the app, I receive a warning telling that I have to install Net Framework:
+### When starting the app, I receive a warning telling that I have to install Net Framework, why?
 
 ![Warning](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/NetWarning.png)
 
