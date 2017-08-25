@@ -227,16 +227,11 @@ Lets you cut out pieces of the frames that you don't want. This action is applie
 
 To export/save your animation, you need to follow a few steps:
 
-1. Click "Save As..." or press <kbd>Ctrl + S</kbd>. A panel will open on the right side of the screen.
+1. Click "Save As..." or press <kbd>Ctrl + S</kbd>. [A panel](https://github.com/NickeManarin/ScreenToGif/wiki/Help#action-sidebar) will open on the right side of the screen.
 2. Select the type of the output file (gif, video, separated images or project).
 3. (Optional) Adjust the options for the output file.
 4. Select a folder and filename for the output file.
 5. Click to Save at the bottom of that panel. :)
-
-***
-### Other
-
-...
 
 ***
 #### Options
@@ -244,6 +239,14 @@ To export/save your animation, you need to follow a few steps:
 ![Options](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Options.gif)
 
 This is the window that allows you to adjust all the settings of the app.
+
+* **Application**: 📦 
+* **Interface**: 📊 
+* **Language**: 🌐
+* **Temp. Files**: 🗃️
+* **Extras**: 🚩
+* **Donate**: 💰
+* **About**: ℹ️
 
 ## FAQ
 
