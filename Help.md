@@ -234,7 +234,7 @@ To export/save your animation, you need to follow a few steps:
 5. Click to Save at the bottom of that panel. :)
 
 ***
-#### Options
+#### Options ⚙️
 
 ![Options](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Options.gif)
 
