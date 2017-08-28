@@ -190,7 +190,7 @@ Lets you save you animation as a Gif, video, project or separated images.
 
     1. **Gif**:  
         ![Save As Gif](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/SaveAs-Gif.png?raw=true)  
-        There's three encoders available: V2, V1 and System. *System* uses a default palette, very fast, but not so pretty. *V1* uses a neural quantizer to calculate the colors. *V2* uses a more simple algorithm that gets the most used colors, not suitable to frames with more than 256 colors.
+        There's three encoders available: v2.0, v1.0 and System. *System* uses a default palette, very fast, but not so pretty. *V1* uses a neural quantizer to calculate the colors. *V2* uses the Octree algorithm, usually produces a smaller gif, but with a noticeable color banding.
 
     2. **Video**:  
         ![Save As Video](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/SaveAs-Video.png?raw=true)  
