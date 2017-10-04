@@ -247,11 +247,3 @@ This is the window that allows you to adjust all the settings of the app.
 * **Extras**: 🚩
 * **Donate**: 💰
 * **About**: ℹ️
-
-## FAQ
-
-### When starting the app, I receive a warning telling that I have to install Net Framework, why?
-
-![Warning](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/NetWarning.png)
-
-You have an older version of Net Framework. In order to run the app, download Net Framework 4.6.1 or newer directly from Microsoft.
