@@ -10,6 +10,7 @@ There's two ways to translate the texts of this app. I recommend using the **Scr
 
 1. Download the [**Translator** from here.](https://github.com/NickeManarin/ScreenToGif-Website/raw/master/downloads/ScreenToGif%20Translator.zip)
 2. Internet connection, because the app loads the resources from this project.
+3. Since the Translator needs to download some files, put it inside a folder with enough privilegies to be able to create folder and files (such as your desktop or documents folder).
 
 ## Translating
 
