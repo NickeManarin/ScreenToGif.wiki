@@ -12,7 +12,7 @@ Currently, the only way to translate the texts of the website is by opening the 
 
 ## Translating
 
-_It looks easy, but there's a bunch of texts to translate. If you feel like there's too much to translate, you can translate partially and let others as it is. Any help is valuable, so thank you for your contribution!_
+_It looks easy, but there's a bunch of texts to translate. If you feel like there's too much texts, you can translate partially and let others as it is. Any help is valuable, so thank you for your contribution!_
 
 You just need to translate the content inside the double quotes:
 
