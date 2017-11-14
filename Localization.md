@@ -32,7 +32,7 @@ If you open a translation file from your computer, the app will recognize the la
 
 _A generic translation acts as a fallback resource if a specific translation bound to the region of your environment is not present._
 
-##Acquiring the translatable texts
+## Acquiring the translatable texts
 
 1. Head over to the [Localization folder](https://github.com/NickeManarin/ScreenToGif/tree/master/ScreenToGif/Resources/Localization).
 2. Download/copy any of the **xaml** files. (I recommend to download the [English](https://raw.githubusercontent.com/NickeManarin/ScreenToGif/master/ScreenToGif/Resources/Localization/StringResources.en.xaml) version or the [Brazilian Portuguese](https://raw.githubusercontent.com/NickeManarin/ScreenToGif/master/ScreenToGif/Resources/Localization/StringResources.pt-BR.xaml) because they are always updated)
