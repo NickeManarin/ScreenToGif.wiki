@@ -7,7 +7,8 @@ Currently, the only way to translate the texts of the website is by opening the 
 ## Acquiring the translatable texts
 
 1. [Visit this link to open the English texts to translate](https://raw.githubusercontent.com/NickeManarin/ScreenToGif-Website/master/js/lang.js).
-2. When saving the text, please use the UTF-8 encoding.
+2. Copy the text to your preferred text editor or download the file if your browser prompts you to do so. 
+3. If saving the text, please use the UTF-8 encoding.
 
 ## Translating
 
