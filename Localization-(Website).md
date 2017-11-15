@@ -22,7 +22,7 @@ Example, English to Brazilian Portuguese.
 
 `s_home: "Início", \\This is a comment`
 
-The `s_home` is the key to the text translation, the comma after the translatable text is required if there's another line of text afterwards and the text after the double slashes `\\` is a comment and it should not be translated.
+The `s_home` is the key to the text translation, the comma after the translatable text is required if there's another line of text afterwards, and the text after the double slashes `\\` is a comment and it should not be translated.
 
 _To represent a new line, you can use `<br>` and the browser will understand it._
 
