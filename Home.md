@@ -3,7 +3,7 @@
 
 ![Help](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Help.png)  
 ## [[How to use ScreenToGif|Help]] 
-###[[Tips for installing the app|Tips for installing this app using the command line]]
+### [[Tips for installing the app|Tips for installing this app using the command line]]
 ## [[FAQ|FAQ-(Frequently-Asked-Questions)]] 
 
 ## [[Known issues|Known-Issues]] 
