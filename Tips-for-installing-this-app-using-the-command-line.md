@@ -1,7 +1,7 @@
 ## Switches
 The MSI (installer) of this app has two switches that you can control while installing it via the command line:
 
-`INSTALLDESKTOPSHORTCUT` adds or not the **desktop **shortcuts (yes/no).  
+`INSTALLDESKTOPSHORTCUT` adds or not the **desktop** shortcuts (yes/no).  
 `INSTALLSHORTCUT` adds or not the **start menu** shortcuts (yes/no).  
 
 ## Example
