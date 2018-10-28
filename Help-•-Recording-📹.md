@@ -1,10 +1,8 @@
-### Recording 📹
-
 ![Startup](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Startup.png)
 
 ScreenToGif allows you to record part of your screen with the **[Screen Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#screen-recorder)**, also there's the **[Webcam Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#webcam-recorder)** and the **[Board Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#board-recorder)**.
 
-#### Screen Recorder
+### Screen Recorder
 ![Screen recorder window](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Recorder.png)
 
 The screen recorder is composed of a hollow window with the main controls on the bottom.
@@ -24,7 +22,7 @@ Notes:
 * The numeric fields of this app will respond to your mouse scroll wheel, increasing/decreasing by 1. When combining with <kbd>Ctrl</kbd> or <kbd>Shift</kbd> it will increase/decrease by 5 or 10 respectively.
 * You cannot resize the recorder window during the recording.
 
-#### Webcam Recorder
+### Webcam Recorder
 
 ![Webcam Recorder](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Webcam.png)
 
@@ -42,7 +40,7 @@ Notes:
 
 * To increase or decrease the size of the recording, you should resize the window. 
 
-#### Board Recorder
+### Board Recorder
 
 ![Board Recorder](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Board.png)
 
