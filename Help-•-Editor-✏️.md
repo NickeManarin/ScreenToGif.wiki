@@ -1,10 +1,8 @@
-### Editor ✏️
-
 ![Editor](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Editor.png)
 
 The editor is the main part of ScreenToGif. It's composed of four main parts, the ribbon, the viewer, the action sidebar and the frame list (and bottom controls).
 
-#### Ribbon
+### Ribbon
 ![Ribbon](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Ribbon.gif)
 
 The ribbon lets you access all of the editing features of ScreenToGif.
@@ -102,7 +100,7 @@ The ribbon lets you access all of the editing features of ScreenToGif.
     1. **General**: Information about the current recording.
     2. **Selected Frame**: Information about the current frame.
 
-#### Viewer
+### Viewer
 
 ![Viewer](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Viewer.gif)
 
@@ -110,7 +108,7 @@ The viewer consists of a zoomable control that supports *Mouse + Keyboard* inter
 * **Zoom** <kbd>Ctrl + Scroll</kbd>: From 5% to 500%, using the scrollwheel while hovering the viewer to zoom.  
 * **Seek** <kbd>Scroll</kbd>: Use the scrollwheel while hovering the viewer to seek (navigate among frames).  
 
-#### Action sidebar
+### Action sidebar
 
 The action sidebar is a panel that appears to the left of the **[Editor](https://github.com/NickeManarin/ScreenToGif/wiki/Help#editor)**, only for a certain amount of actions, such as:  
 
@@ -155,6 +153,6 @@ Lets you cut out pieces of the frames that you don't want. This action is applie
 
 * **Cinemagraph**:  
 
-#### Frame list
+### Frame list
 
 [image here]
