@@ -6,7 +6,7 @@ This free tool was (and still is) mainly projected to work as a quick and small 
 
 ### [[Recording 📹|Help - Recording 📹]]
 
-### [[Editor ✏️|Help - Editor ✏️]]
+### [[Editor ✏️|Help ▪ Editor ✏️]]
 #### [[> Exporting your project|Help - Editor ✏️ - Exporting your project]]
 
 ### [[Options ⚙️|Help - Options ⚙️]]
