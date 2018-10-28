@@ -1,5 +1,3 @@
-<h1 align="center">ScreenToGif Wiki</h1>
-
 <h2 align="left"><img alt="help" height="36" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Help.png"/> <a href="https://github.com/NickeManarin/ScreenToGif/wiki/Help" target="_blank">How to use</a></h2>
 
 <h4 align="left" style="margin-left:20px"><g-emoji ios-version="6.0" fallback-src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4bf.png" alias="warning">💿</g-emoji> <a href="https://github.com/NickeManarin/ScreenToGif/wiki/Tips-for-installing-this-app-using-the-command-line" target="_blank">Special options for installing the app</a></h4>
