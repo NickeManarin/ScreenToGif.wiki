@@ -9,18 +9,4 @@ This free tool was (and still is) mainly projected to work as a quick and small 
 ### [[Editor ✏️|Help • Editor ✏️]]
 #### [[> Exporting your project|Help • Editor ✏️ • Exporting your project]]
 
-***
-
-## Options ⚙️
-
-![Options](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Options.gif)
-
-This is the window that allows you to adjust all the settings of the app.
-
-* **Application**: 📦 
-* **Interface**: 📊 
-* **Language**: 🌐
-* **Temp. Files**: 🗃️
-* **Extras**: 🚩
-* **Donate**: 💰
-* **About**: ℹ️
+### [[Options ⚙️|Help • Options ⚙️]]
