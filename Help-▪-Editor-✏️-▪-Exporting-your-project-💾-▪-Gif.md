@@ -20,10 +20,15 @@ It's the newest encoder available. It uses the Octree algorithm to reduce the nu
 ### Encoder: _FFmpeg_ 
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-FFmpeg.png"/></p>
 
-In order to export using this encoder, [you'll need to download FFmpeg](https://github.com/NickeManarin/ScreenToGif/wiki/Help-%E2%96%AA-Options-%E2%9A%99%EF%B8%8F).
+With this encoder, the configuration is set via text. The commands are passed to FFmpeg during the encoding. This is the default configuration (if you lost it):
 
+> -lavfi palettegen=stats_mode=diff[pal],[0:v][pal]paletteuse=new=1:diff_mode=rectangle
+
+In order to export using this encoder, [you'll need to download FFmpeg](https://github.com/NickeManarin/ScreenToGif/wiki/Help-%E2%96%AA-Options-%E2%9A%99%EF%B8%8F).
 
 ### Encoder: _Gifski_ 
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-Gifski.png"/></p>
+
+Use the slider to change the quality of the output gif. The greater the value (slider more to the left), the better the final gif is.
 
 In order to export using this encoder, [you'll need to download Gifski](https://github.com/NickeManarin/ScreenToGif/wiki/Help-%E2%96%AA-Options-%E2%9A%99%EF%B8%8F).
