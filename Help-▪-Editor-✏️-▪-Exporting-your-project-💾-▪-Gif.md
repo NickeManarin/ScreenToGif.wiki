@@ -7,9 +7,14 @@ You can export your project as **Gif** using 5 different types of encoders:
 ### Encoder: _2.0_ 
 <p align="center"><img alt="output v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-v2.png"/></p>
 
-It's the newest encoder available. It uses the Octree algorithm to reduce the number of colors to 256. It produces a noticeable color banding, so it's best suited for animations with less colors and no gradients. For example, a recording of simple page (such as GitHub) will output an acceptable gif.
+It's the newest encoder available. It uses the Octree algorithm to reduce the number of colors to 256. It produces a noticeable [color banding](https://en.wikipedia.org/wiki/Colour_banding), so it's best suited for animations with less colors and no gradients. For example, a recording of simple page (such as GitHub) will output an acceptable gif.
 
-<p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-v2-Less.gif"/></p>
+> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-v2-Less.gif"/></p>Size: 74.7KB
+
+You can notice that this gif has some subtle artifacts (see the tags, when I'm hovering with the cursor). What happens is that the first frame colors are out of sync with the color of the frame after the cursor leaves hovering the tag.
+
+It's caused because the first frame needs to be fully encoded (all pixels are there to be quantized, color-reduced), but the frame where the cursor moves only has those pixels to be encoded (the ones that changed).
+Less pixels to be encoded, means more color integrity.
 
 ### Encoder: _1.0_
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-v1.png"/></p>
