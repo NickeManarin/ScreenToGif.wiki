@@ -19,7 +19,7 @@ Less pixels to be encoded, means more color integrity.
 ### Encoder: _1.0_
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-v1.png"/></p>
 
-<p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-v1-Less.gif"/></p>
+> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-v1-Less.gif"/></p> Size: 111 KB
 
 ### Encoder: _System_
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-System.png"/></p>
@@ -27,7 +27,7 @@ Less pixels to be encoded, means more color integrity.
 This encoder uses a default palette, so the gif quality will be noisy, with lots of dither.
 You can control the looping of the gif.
 
-<p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-System-Less.gif"/></p>
+> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-System-Less.gif"/></p> 1,75 MB
 
 ### Encoder: _FFmpeg_ 
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-FFmpeg.png"/></p>
@@ -36,7 +36,9 @@ With this encoder, the configuration is set via text. The commands are passed to
 
 > -lavfi palettegen=stats_mode=diff[pal],[0:v][pal]paletteuse=new=1:diff_mode=rectangle
 
-<p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-FFmpeg-Less.gif"/></p>
+If you wish to tweak that command, take a look at [FFmpeg documentation](https://ffmpeg.org/ffmpeg.html).
+
+> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-FFmpeg-Less.gif"/></p> Size: 41,7 KB
 
 In order to export using this encoder, [you'll need to download FFmpeg](https://github.com/NickeManarin/ScreenToGif/wiki/Help-%E2%96%AA-Options-%E2%9A%99%EF%B8%8F).
 
@@ -45,6 +47,6 @@ In order to export using this encoder, [you'll need to download FFmpeg](https://
 
 Use the slider to change the quality of the output gif. The greater the value (slider more to the left), the better the final gif is.
 
-<p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-Gifski-Less.gif"/></p>
+> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-Gifski-Less.gif"/></p> Size: 375 KB
 
 In order to export using this encoder, [you'll need to download Gifski](https://github.com/NickeManarin/ScreenToGif/wiki/Help-%E2%96%AA-Options-%E2%9A%99%EF%B8%8F).
