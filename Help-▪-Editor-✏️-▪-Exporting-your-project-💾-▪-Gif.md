@@ -17,6 +17,9 @@ It's the newest encoder available. It uses the Octree algorithm to reduce the nu
 ### Encoder: _System_
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-System.png"/></p>
 
+This encoder uses a default palette, so the gif quality will be noisy, with lots of dither.
+You can control the looping of the gif.
+
 ### Encoder: _FFmpeg_ 
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-FFmpeg.png"/></p>
 
