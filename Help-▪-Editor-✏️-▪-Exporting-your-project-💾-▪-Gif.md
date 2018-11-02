@@ -36,7 +36,7 @@ With this encoder, the configuration is set via text. The commands are passed to
 
 > -lavfi palettegen=stats_mode=diff[pal],[0:v][pal]paletteuse=new=1:diff_mode=rectangle
 
-If you wish to tweak that command, take a look at [FFmpeg documentation](https://ffmpeg.org/ffmpeg.html).
+If you wish to tweak that command, take a look at the [FFmpeg documentation](https://ffmpeg.org/ffmpeg.html).
 
 > <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-FFmpeg-Less.gif"/></p> Size: 41,7 KB
 
