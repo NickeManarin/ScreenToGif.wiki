@@ -23,8 +23,24 @@ To export/save your animation/project, you need to follow a few steps:
 
 Here's a detailed workflow for exporting your project as each file type.
 
-#### [[Gif|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Gif]]
-#### [[Apng|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Apng]]
-#### [[Video|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Video]]
-#### [[Project|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Project]]
-#### [[Images (frames)|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Images (frames)]]
+### [[Gif|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Gif]]
+[[See this page|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Gif]], to learn more about it.
+
+### [[Apng|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Apng]]
+[[See this page|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Apng]], to learn more about it.
+
+### [[Video|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Video]]
+[[See this page|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Video]], to learn more about it.
+
+### Project
+
+ScreenToGif works with the concept of projects. Every time that you record your screen or import a media, the app will create a project and it will store all related data inside a folder (you can configure where the app saves all data).
+
+If you wish to share your project with someone else (or if you wish to keep working with it later on), you can simply export your project as a file.
+
+### Images (frames)
+
+When recording or loading a media, ScreenToGif will store it as a sequence of frames. These frames can be individually exported as PNG images.
+All selected frames will be exported, so if you wish to export all frames, you'll need to select all frames too (<kbd>Ctrl + A</kbd> is the keyboard shortcut).
+
+It's optional if you wish to export the frames as a single ZIP file, or as image files. When exporting without zipping, the app won't create a folder.
