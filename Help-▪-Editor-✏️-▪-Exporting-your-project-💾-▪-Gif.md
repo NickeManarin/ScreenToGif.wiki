@@ -29,7 +29,7 @@ This is the older encoder created for this app. It's similar to _Encoder 2.0_, b
 This encoder uses a default palette, so the gif quality will be noisy, with lots of dither.
 You can control the looping of the gif.
 
-> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-System-Less.gif"/></p>Size: 1,75 MB
+> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-System-Less.gif"/></p>Size: 1.75 MB
 
 ### Encoder: _FFmpeg_ 
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-FFmpeg.png"/></p>
@@ -40,7 +40,7 @@ With this encoder, the configuration is set via text. The commands are passed to
 
 If you wish to tweak that command, take a look at the [FFmpeg documentation](https://ffmpeg.org/ffmpeg.html).
 
-> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-FFmpeg-Less.gif"/></p> Size: 41,7 KB
+> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-FFmpeg-Less.gif"/></p> Size: 41.7 KB
 
 In order to export using this encoder, [you'll need to download FFmpeg](https://github.com/NickeManarin/ScreenToGif/wiki/Help-%E2%96%AA-Options-%E2%9A%99%EF%B8%8F).
 
