@@ -19,6 +19,8 @@ Less pixels to be encoded, means more color integrity.
 ### Encoder: _1.0_
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-v1.png"/></p>
 
+This is the older encoder created for this app. It's similar to _Encoder 2.0_, but it usually creates a gif with better colors and a little bit bigger in file size.
+
 > <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-v1-Less.gif"/></p> Size: 111 KB
 
 ### Encoder: _System_
