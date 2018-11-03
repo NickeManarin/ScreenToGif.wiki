@@ -19,9 +19,9 @@ To export/save your animation/project, you need to follow a few steps:
 4. Select a folder and filename for the output file.
 5. Click to Save at the bottom of that panel. :)
 
-## Detailed workflow for each file type 🏗
+## File type 🏗
 
-Here's a detailed workflow for exporting your project as each file type.
+Here's some details about exporting your project for each file type.
 
 ### [[Gif|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Gif]]
 [[See this page|Help ▪ Editor ✏️ ▪ Exporting your project 💾 ▪ Gif]], to learn more about it.
