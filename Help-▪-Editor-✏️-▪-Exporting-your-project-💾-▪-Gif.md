@@ -29,7 +29,7 @@ This is the older encoder created for this app. It's similar to _Encoder 2.0_, b
 This encoder uses a default palette, so the gif quality will be noisy, with lots of dither.
 You can control the looping of the gif.
 
-> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-System-Less.gif"/></p> 1,75 MB
+> <p align="center"><img alt="example gif v2" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Example-System-Less.gif"/></p>Size: 1,75 MB
 
 ### Encoder: _FFmpeg_ 
  <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Gif-Encoder-FFmpeg.png"/></p>
