@@ -1,5 +1,7 @@
 ## Action sidebar
 
+> ⚠️ This section of the wiki is currently under construction. ⚠️
+
 The action sidebar is a panel that appears to the left of the **[Editor](https://github.com/NickeManarin/ScreenToGif/wiki/Help-%E2%96%AA-Editor-%E2%9C%8F%EF%B8%8F)**, only for a certain amount of actions, such as:  
 
 * **New Animation**: 🆕  
@@ -42,3 +44,5 @@ Lets you cut out pieces of the frames that you don't want. This action is applie
 * **Watermark**:  
 
 * **Cinemagraph**:  
+
+> ⚠️ This section of the wiki is currently under construction. ⚠️
