@@ -1,6 +1,8 @@
 # User guide of ScreenToGif 🎬
 
-This free tool was (and still is) mainly projected to work as a quick and small screen recorder. If you plan to record hours of fullscreen content, I recommend switching to more advanced software.
+This **free** tool was designed to work as a **quick** and small screen recorder. 
+
+If you plan to record more than a few minutes, I recommend switching to more advanced software.
 
 ## [[Recording 📹|Help ▪ Recording 📹]]
 
