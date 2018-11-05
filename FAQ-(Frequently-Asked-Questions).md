@@ -1,4 +1,4 @@
-### Why can't I import videos?
+## Why can't I import videos?
 
 ![Without media features](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Without-Media-Features.png)
 
@@ -10,9 +10,7 @@ Go to **Turn Windows features on or off**, scroll down until you see **Media Fea
 
 (I believe that some Windows version, such as **N**, are not distributed with _Windows Media Player_)
 
-***
-
-### How can I export the project to a video (MP4/WebM/AVI/WMV)?
+## How can I export the project to a video (MP4/WebM/AVI/WMV)?
 
 Video export is handled by an external tool called **FFmpeg**.
 
@@ -26,15 +24,13 @@ Finish downloading the zip file, open and copy the file called **ffmpeg.exe** an
 
 Open **ScreenToGif**, head over to **Options** > **Extras** and select the file that you just pasted.
 
-![Extras, select FFmpeg.exe](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Extras.png)
+![Extras, select FFmpeg.exe](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Options-Extras.png)
 
 After that, you just need to select output type **Video** and the encoder **FFmpeg**.
 
 ![FFmpeg](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/SaveAs-Video.png)
 
-***
-
-### When starting the app, I receive a warning telling that I have to install Net Framework, why?
+## When starting the app, I receive a warning telling that I have to install Net Framework, why?
 
 ![Warning](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/NetWarning.png)
 
