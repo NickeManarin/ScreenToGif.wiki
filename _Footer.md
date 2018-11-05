@@ -1,1 +1,3 @@
-[[« Return home|Home]]
+Navigate back to:  
+[[« Home|Home]]  
+[[« Help|Help]]
