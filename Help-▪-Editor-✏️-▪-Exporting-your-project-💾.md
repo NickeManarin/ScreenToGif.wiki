@@ -13,11 +13,15 @@
 
 To export/save your animation/project, you need to follow a few steps:
 
+> ⚠️ This section of the wiki is currently under construction. ⚠️
+
 1. Click "Save As..." or press <kbd>Ctrl + S</kbd>. [A panel](https://github.com/NickeManarin/ScreenToGif/wiki/Help-▪-Editor-✏️#action-sidebar) will open on the right side of the screen.
 2. Select the type of the output file (gif, apng, video, separated images or project).
 3. (Optional) Adjust the options for the output file.
 4. Select a folder and filename for the output file.
 5. Click to Save at the bottom of that panel. :)
+
+> ⚠️ This section of the wiki is currently under construction. ⚠️
 
 ## File type 🏗
 
