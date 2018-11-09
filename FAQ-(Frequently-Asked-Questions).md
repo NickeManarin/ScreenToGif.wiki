@@ -1,15 +1,3 @@
-## Why can't I import videos?
-
-![Without media features](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Without-Media-Features.png)
-
-The tool that lets you import videos requires _Windows Media Player_ media features. So to enable the video importer, you need to turn '_WMP_' on.
-
-Go to **Turn Windows features on or off**, scroll down until you see **Media Features**, check that option.
-
-![Without media features](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Media-Features.png)
-
-(I believe that some Windows version, such as **N**, are not distributed with _Windows Media Player_)
-
 ## How can I export the project to a video (MP4/WebM/AVI/WMV)?
 
 Video export is handled by an external tool called **FFmpeg**.
