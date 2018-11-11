@@ -1,4 +1,4 @@
-These are some issues that I receive a lot of feedback from, but they happen because of third parties (for example, a system wide configuration or a system wide bug).
+These are some issues that I receive a lot of feedback from, some of them happen because of third parties (for example, a system wide configuration or a system wide bug). 
 
 ## Types of issue 
 █ - **Impenetrable issue**, requires intervention by the developer, usually requiring code fixes and new releases of the software.  
