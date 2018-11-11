@@ -1,4 +1,4 @@
-## Output types 🗃
+## 🗃 Output types
 
 <p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/File-Types.png"/></p>
 
@@ -9,7 +9,7 @@
 * _ScreenToGif project_: You can export your project to keep working on it later on. 
 * _Images (frames)_: You can export all the selected frames as images too.
 
-## Basic workflow for exporting our project ⚒ 
+## ⚒ Basic workflow for exporting our project 
 
 To export/save your animation/project, you need to follow a few steps:
 
@@ -23,7 +23,7 @@ To export/save your animation/project, you need to follow a few steps:
 
 > ⚠️ This section of the wiki is currently under construction. ⚠️
 
-## File type 🏗
+## 🏗 File type
 
 Here's some details about exporting your project for each file type.
 
