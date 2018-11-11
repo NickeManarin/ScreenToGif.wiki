@@ -23,7 +23,7 @@ To export/save your animation/project, you need to follow a few steps:
 
 > ⚠️ This section of the wiki is currently under construction. ⚠️
 
-## 🏗 File type
+## 🏗 File types
 
 Here's some details about exporting your project for each file type.
 
