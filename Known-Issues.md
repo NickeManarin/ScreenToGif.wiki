@@ -1,3 +1,5 @@
+> ⚠ [[In a near future, this wiki page will be deleted, in order to use this other page|https://github.com/NickeManarin/ScreenToGif/wiki/Help-▪-Known-issues]] ⚠
+
 ### Known bugs:
 
 ♠ OutOfMemory exception when importing videos.  
