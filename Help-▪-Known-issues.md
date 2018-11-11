@@ -7,4 +7,4 @@ These are some issues that I receive a lot of feedback from, but they happen bec
 
 ### Issues
 * [[▓ Error after recording, while opening the editor window. (Windows 7)|Help ▪ Issues ▪ Error while opening the Editor window]]  
-* [[▓ The video importer keeps loading indefinitely|Help ▪ Issues ⚠ ▪ Video importer fails to load]]
+* [[▓ The video importer keeps loading indefinitely|Help ▪ Issues ▪ Video importer fails to load]]
