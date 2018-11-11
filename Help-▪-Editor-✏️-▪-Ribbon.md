@@ -56,9 +56,10 @@ The ribbon lets you access all of the editing features of ScreenToGif.
 * **Edit**: ✏️
     1. **Frames**: Frame deletion controls.
         * **Delete** <kbd>Delete</kbd>: Deletes all selected frames. Gives you a warning when deleting all frames.
+        * **Remove Duplicates** <kbd>Alt + Delete</kbd>: Removes duplicate frames based on a similarity percentage (pixel-by-pixel comparison). You can choose whether you want to adjust the delay between the removed frames or not.  
+        * **Reduce Frame Count** <kbd>Ctrl + Shift + Delete</kbd>: Removes N frames after every M frames, without counting the removed ones. With this feature you can reduce the framerate.
         * **Delete All Previous** <kbd>Alt + Left</kbd>: Deletes all previous frames, before the selected frame. For example, you select frame number 9, the frames 0-8 will be deleted.
         * **Delete All Next** <kbd>Alt + Right</kbd>: Deletes all next frames, after the selected frame. For example, you select frame number 9, the frames 10-15 will be deleted.
-        * **Reduce Frame Count** <kbd>Ctrl + Shift + Delete</kbd>: Removes N frames after every M frames, without counting the removed ones. With this feature you can reduce the framerate.
 
     2. **Reordering**: Frame ordering, you can move frames, invert the order, etc.
         * **Reverse** <kbd>Ctrl + Alt + R</kbd>: Reverses the order of the frame list. The first frame becomes the last one.
@@ -78,15 +79,18 @@ The ribbon lets you access all of the editing features of ScreenToGif.
 
     2. **Text**: Text elements, such as Captions, Title Frames and Free Text.
         * **Caption** <kbd>Alt + S</kbd>: Opens the **Caption** panel.
+        * **Key Strokes** <kbd>Alt + H</kbd>: Lets you add the keys that you pressed during the recording on your project. You can control which key stroke will be displayed, by add or removing the key strokes.  
         * **Free Text** <kbd>Alt + F</kbd>: Opens the **Free Text** panel.
         * **Title Frame** <kbd>Alt + T</kbd>: Opens the **Title Frame** panel.
 
     3. **Overlay**: Frame overlays, like Free Drawings, Watermark, etc.
         * **Free Drawing** <kbd>Alt + D</kbd>: Opens the **Free Drawing** panel.
         * **Progress** <kbd>Alt + P</kbd>: Opens the **Progress** panel.
+        * **Mouse Clicks** <kbd>Alt + I</kbd>: Lets you display when you clicked during your recording. Requires you to have enabled the option to capture the cursor for the current project.  
+        * **Border** <kbd>Alt + B</kbd>: Lets you add borders on your animation. You can fine tune each side of the border. You can select multiple frames to apply this feature. Opens the **Border** panel.
+        * **Obfuscate** <kbd>Ctrl + H</kbd>: This tool allows you to obfuscate (pixelate) any part of your frames.
         * **Watermark** <kbd>Alt + W</kbd>: Lets you add an image as watermark, setting the position, scale and opacity. You can select multiple frames to apply this feature. Opens the **Watermark** panel.
         * **Cinemagraph** <kbd>Alt + G</kbd>: [What's Cinemagraph?](https://en.wikipedia.org/wiki/Cinemagraph) Use the paint tools to paint on top of the parts of the image that should animate. The unselected parts will stay static (fixed, not changing) using the first frame as base. This action is applied to all frames. Opens the **Cinemagraph** panel.
-        * **Border** <kbd>Alt + B</kbd>: Lets you add borders on your animation. You can fine tune each side of the border. You can select multiple frames to apply this feature. Opens the **Border** panel.
 
 * **Transitions**: 🔀
     1. **Styles**: Fade (to the next frame or to a specific color) or Slide (to the next frame).
