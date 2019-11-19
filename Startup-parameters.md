@@ -1,4 +1,4 @@
-## Startup parameters
+## Arguments
 The app can interpret these parameters when starting:
 
 * **-lang** or **/lang**: Sets the language of the app to the selected culture. The next parameter should be the language code, for example: **pt**, **ru**, **es-AR**, etc.
