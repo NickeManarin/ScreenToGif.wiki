@@ -10,4 +10,6 @@
 
 <h4 align="left" style="margin-left:20px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌐 <a href="https://github.com/NickeManarin/ScreenToGif/wiki/Localization-(Website)" target="_blank">How to translate the website</a></h4>
 
+<h4 align="left" style="margin-left:20px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;📦 <a href="https://github.com/NickeManarin/ScreenToGif/wiki/Localization-(Installer)" target="_blank">How to translate the installer</a></h4>
+
 <h2 align="left"><g-emoji ios-version="6.0" fallback-src="https://assets-cdn.github.com/images/icons/emoji/unicode/26a0.png" alias="warning">⚠️</g-emoji> <a href="https://github.com/NickeManarin/ScreenToGif/wiki/Help-▪-Known-issues" target="_blank">Known issues</a></h2>
