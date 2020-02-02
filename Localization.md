@@ -1,18 +1,18 @@
-# How can I localize/translate ScreenToGif?
+# ❓ How can I localize/translate ScreenToGif?
 
 _First thing, check if the translation isn't already done! Or up to date._ 
 
 There's two ways to translate the texts of this app. I recommend using the **ScreenToGif Translator** tool, but you can use a standard text editor too.
 
-# Using the translator tool:
+## 🕶 Using the translator tool:
 
-## Requirements
+### 📃 Requirements
 
 1. Download the [**Translator** from here.](https://github.com/NickeManarin/ScreenToGif-Website/raw/master/downloads/ScreenToGif%20Translator.zip)
 2. Internet connection, because the app loads the resources from this project.
 3. Since the Translator needs to download some files, put it inside a folder with enough privilegies to be able to create folder and files (such as your desktop or documents folder).
 
-## Translating
+### ✏ Translating
 
 ![Translator](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Translator.png)
 
@@ -22,9 +22,9 @@ If you choose to select a language from the list, you must click the **Refresh**
 
 If you open a translation file from your computer, the app will recognize the language by the identifier on the name, such as *StringResources.en.xaml* recognized as English.
 
-# Using the old way (not recommended):
+## 🧓 Using the old way (not recommended):
 
-## Requirements
+### 📃 Requirements
 
 1. A **text editor** or maybe **Visual Studio**.
 2. The `StringResources.en.xaml` file, that contains all the translatable text.
@@ -32,13 +32,13 @@ If you open a translation file from your computer, the app will recognize the la
 
 _A generic translation acts as a fallback resource if a specific translation bound to the region of your environment is not present._
 
-## Acquiring the translatable texts
+### 📡 Acquiring the translatable texts
 
 1. Head over to the [Localization folder](https://github.com/NickeManarin/ScreenToGif/tree/master/ScreenToGif/Resources/Localization).
 2. Download/copy any of the **xaml** files. (I recommend to download the [English](https://raw.githubusercontent.com/NickeManarin/ScreenToGif/master/ScreenToGif/Resources/Localization/StringResources.en.xaml) version or the [Brazilian Portuguese](https://raw.githubusercontent.com/NickeManarin/ScreenToGif/master/ScreenToGif/Resources/Localization/StringResources.pt-BR.xaml) because they are always updated)
 3. When saving the text, please use the UTF-8 encoding.
 
-## Translating
+### ✏ Translating
 
 _It looks easy, but there's a lot to translate._
 
@@ -54,13 +54,13 @@ _To represent a new line, you can use &#x0d; and to represent a carriage return 
 
 `<s:String x:Key="Editor.File.SaveProject">Save as&#x0d;Project</s:String>`
 
-## File naming
+### 💾 File naming
 
 Simple, name like (replace with your LCID): 
 
 **StringResources.**pt-BR**.xaml**
 
-# Testing
+## 🧪 Testing
 
 You can test your translations by using the importer.
 
@@ -72,7 +72,7 @@ _There's a fallback mechanism, if one resource is not found within the last reso
 
 _Also, there's a problem with this feature, special characters such as **NewLine**: (&amp;#x0d;) may not appear correctly, but they will after I release your translation with the app._
 
-# After it's done
+## 📩 After it's done
 
 * You can send the `xaml` file as attachment to [nicke@outlook.com.br](malito:nicke@outlook.com.br). Don't forget to provide your name or nickname.
 * Or make a pull request (PR) using Git:
