@@ -1,6 +1,6 @@
 ### Overview
 
-For some users, the app crashes while trying to record the screen using the **DesktopDuplication API (DirectX)** with messages like these:
+For some users, the app crashes while trying to record the screen using the **DesktopDuplication API (DirectX)** with a message like this:
 
 > HRESULT: **[0x887A0001]**,  
 Module: [SharpDX.DXGI],  
