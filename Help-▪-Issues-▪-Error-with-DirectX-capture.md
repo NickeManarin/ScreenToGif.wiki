@@ -2,7 +2,9 @@
 
 For some users, the app crashes while trying to record the screen using the **DesktopDuplication API (DirectX)** with messages like these:
 
-> HRESULT: **[0x887A0001]**, Module: [SharpDX.DXGI], ApiCode: **[DXGI_ERROR_INVALID_CALL/InvalidCall]**   
+> HRESULT: **[0x887A0001]**,  
+Module: [SharpDX.DXGI],  
+ApiCode: **[DXGI_ERROR_INVALID_CALL/InvalidCall]**   
 Message: The application made a call that is invalid...
 
 <p align="center"><img alt="message" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Issues-DirectX-Message.png"/></p>
