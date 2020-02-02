@@ -2,7 +2,7 @@
 
 _First thing, check if the translation isn't already done! Or up to date._ 
 
-Currently, the only way to translate the texts of the website is by opening the **lang.js** file provided below with your prefered text editor. 
+Currently, the only way to translate the texts of the website is by opening the **lang.js** file provided below with your preferred text editor. 
 
 ## Acquiring the translatable texts
 
