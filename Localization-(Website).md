@@ -30,4 +30,5 @@ _To represent a new line, you can use `<br>` and the browser will understand it.
 
 # 📩 After it's done
 
-* You can send the `lang.js` file as attachment to [nicke@outlook.com.br](malito:nicke@outlook.com.br). Thank you for your help :)
+You can send the `lang.js` file as attachment to [nicke@outlook.com.br](malito:nicke@outlook.com.br).  
+Thank you for your help :)
