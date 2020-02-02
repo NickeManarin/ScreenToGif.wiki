@@ -1,3 +1,5 @@
+> ⚠️ This section of the wiki is currently outdated. ⚠️
+
 ## How can I export the project to a video (MP4/WebM/AVI/WMV)?
 
 Video export is handled by an external tool called **FFmpeg**.
