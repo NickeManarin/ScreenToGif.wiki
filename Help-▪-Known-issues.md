@@ -11,7 +11,6 @@ These are some issues that I receive a lot of feedback from, some of them happen
 * [[▓ The video importer keeps loading indefinitely|Help ▪ Issues ▪ Video importer fails to load]]
 * ░ When saving a gif using the overwrite option while the output file has a usage lock, no error appears.
 * █ The Cinemagraph feature does not work correctly when applying to a project with a different dpi than the screen.
-* ▓ The Gifski integration does not accept saving something in a path with Chinese characters, for example: "回复".
 
 ### 🆕 Experimental features
 * Full screen recording.
