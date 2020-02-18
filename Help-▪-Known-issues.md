@@ -7,6 +7,7 @@ These are some issues that I receive a lot of feedback from, some of them happen
 
 ### 💥 Issues
 * [[▓ Error when trying to recording using DirectX.|Help ▪ Issues ▪ Error with DirectX capture]] 
+* [[▓ Error while opening the app.|Help ▪ Issues ▪ Error while opening]]
 * [[▓ Error after recording, while opening the editor window.|Help ▪ Issues ▪ Error while opening the Editor window]]  
 * [[▓ The video importer keeps loading indefinitely|Help ▪ Issues ▪ Video importer fails to load]]
 * ░ When saving a gif using the overwrite option while the output file has a usage lock, no error appears.
