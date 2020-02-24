@@ -6,7 +6,7 @@ These are some issues that I receive a lot of feedback from, some of them happen
 ░ - **Noise issue**, it's an annoyance but it does not slows down (so much) or blocks any action of the user.  
 
 ### 💥 Issues
-* [[▓ Error when trying to recording using DirectX.|Help ▪ Issues ▪ Error with DirectX capture]] 
+* [[▓ Error when trying to recording using DirectX. (Invalid call)|Help ▪ Issues ▪ Error with DirectX capture]]  
 * [[▓ Impossible to load SharpDX libraries.|Help ▪ Issues ▪ SharpDX dependencies cannot be loaded]] 
 * [[▓ Error while opening the app.|Help ▪ Issues ▪ Error while opening]]
 * [[▓ Error after recording, while opening the editor window.|Help ▪ Issues ▪ Error while opening the Editor window]]  
