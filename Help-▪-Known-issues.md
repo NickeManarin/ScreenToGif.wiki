@@ -7,6 +7,7 @@ These are some issues that I receive a lot of feedback from, some of them happen
 
 ### 💥 Issues
 * [[▓ Error when trying to recording using DirectX. (Invalid call)|Help ▪ Issues ▪ Error with DirectX capture]]  
+* [[▓ Error when trying to recording using DirectX. (Invalid call on ReleaseFrame)|Help ▪ Issues ▪ Error with DirectX capture (cursor capture)]]  
 * [[▓ Impossible to load SharpDX libraries.|Help ▪ Issues ▪ SharpDX dependencies cannot be loaded]] 
 * [[▓ Error while opening the app.|Help ▪ Issues ▪ Error while opening]]
 * [[▓ Error after recording, while opening the editor window.|Help ▪ Issues ▪ Error while opening the Editor window]]  
