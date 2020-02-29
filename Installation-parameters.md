@@ -15,7 +15,7 @@ With v2.20, the installer got a new face and new features. It's now possible to 
    * _It's enabled by default._
 * `Gifski`: Adds three SharpDX dll's to the install folder. 
    * _It's enabled by default._
-* `Settings`: Adds three SharpDX dll's to the install folder.
+* `Settings`: Adds an empty settings file to the installation folder.
 * `Complete`: Enables creating the shortcuts and sets permission to the install folder. 
    * _Must be set, but it's enabled by default._
 
