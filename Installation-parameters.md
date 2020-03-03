@@ -6,11 +6,11 @@ v2.20 >=
 `INSTALLDESKTOPSHORTCUT` adds or not the **desktop** shortcuts (yes/[_default no_]).  
 `INSTALLSHORTCUT` adds or not the **start menu** shortcuts (yes/[_default no_]).  
 
-v2.22 >=   
+v2.22 >= (switches only available when the UI appears, ignored in silent mode)  
 
-`INSTALLAUTOMATICALLY` runs the installation, with the UI, but automatically (yes/[_default no_]).  
+`INSTALLAUTOMATICALLY` runs the installation automatically (yes/[_default no_]).  
 `INSTALLPORTABLE` simply copies the files (yes/[_default no_]).  
-`RUNAFTER` runs or not the app after the installation, only available when the UI appears (yes/[_default no_]).  
+`RUNAFTER` runs or not the app after the installation (yes/[_default no_]).  
 
 > Starting with the installer of v2.20, [both of these properties are marked as secure](https://docs.microsoft.com/en-us/windows/win32/msi/securecustomproperties?redirectedfrom=MSDN), so they can be used with Intune, for example.
 
