@@ -6,6 +6,8 @@
 
 <h4 align="left" style="margin-left:20px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🙋‍♀️ <a href="https://github.com/NickeManarin/ScreenToGif/wiki/FAQ-%28Frequently-Asked-Questions%29" target="_blank">Frequently asked questions</a></h4>
 
+<h4 align="left" style="margin-left:20px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌐 <a href="https://github.com/NickeManarin/ScreenToGif/wiki/ScreenToGif-network-connections" target="_blank">ScreenToGif network connections</a></h4>
+
 <h2 align="left"><img alt="translate" height="36" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Translate.png"/> <a href="https://github.com/NickeManarin/ScreenToGif/wiki/Localization" target="_blank">How to translate</a></h2>
 
 <h4 align="left" style="margin-left:20px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌐 <a href="https://github.com/NickeManarin/ScreenToGif/wiki/Localization-(Website)" target="_blank">How to translate the website</a></h4>
