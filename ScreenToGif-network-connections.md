@@ -15,8 +15,29 @@ Here's a list of all internet connections ScreenToGif is capable of opening:
         _https://www.fosshub.com/feed/5bfc6fce8c9fe8186f809d24.json_
     * #### Code:
         [ApplicationViewModel.CheckOnGithub()](https://github.com/NickeManarin/ScreenToGif/blob/137335f2e3a525298ed9c0de6ccc262fa2484a7b/ScreenToGif/Model/ApplicationViewModel.cs#L853)  
-        [ApplicationViewModel.CheckOnFosshub()](https://github.com/NickeManarin/ScreenToGif/blob/137335f2e3a525298ed9c0de6ccc262fa2484a7b/ScreenToGif/Model/ApplicationViewModel.cs#L918)  
+        [ApplicationViewModel.CheckOnFosshub()](https://github.com/NickeManarin/ScreenToGif/blob/137335f2e3a525298ed9c0de6ccc262fa2484a7b/ScreenToGif/Model/ApplicationViewModel.cs#L918) 
+ 
+------------------
+* ### Update download
 
+    * #### What: 
+        The app downloads a MSI (Microsoft Installer) file from GitHub. This file is the installer of ScreenToGif.
+    * #### Conditional:
+        If set to download updates automatically in `Options > Application > Automatically install updates after closing the app`.  
+        _OR_  
+        If the user clicks to install the update in the Updater window.  
+    * #### When:
+        The call is made during the startup of the app.  
+        _OR_  
+        The call is made on demand, triggered by the user.
+    * #### Why:
+        In order to improve the experience of installing a new update, this downloads needs to happen. Meaning that the user doesn't need to open the browser to download the update.    
+    * #### Addresses:
+        _https://github.com/NickeManarin/ScreenToGif/releases/download/{version}/ScreenToGif.{version}.Setup.msi_  
+    * #### Code:
+        [ApplicationViewModel.DownloadUpdate()](https://github.com/NickeManarin/ScreenToGif/blob/137335f2e3a525298ed9c0de6ccc262fa2484a7b/ScreenToGif/Model/ApplicationViewModel.cs#L853)  
+
+-------------------
 * ### Translation update check  
 
     * #### What: 
