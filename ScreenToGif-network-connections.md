@@ -1,5 +1,7 @@
 Here's a list of all internet connections ScreenToGif is capable of opening:
 
+> ⚠️ This section of the wiki is currently under construction. ⚠️
+
 * ### Update checks
 
     * #### What: 
@@ -52,3 +54,27 @@ Here's a list of all internet connections ScreenToGif is capable of opening:
     * #### Code:
         [LocalizationHelper.GetWhenResourceWasUpdated()](https://github.com/NickeManarin/ScreenToGif/blob/137335f2e3a525298ed9c0de6ccc262fa2484a7b/ScreenToGif/Util/LocalizationHelper.cs#L209)  
         [LocalizationHelper.DownloadLatest()](https://github.com/NickeManarin/ScreenToGif/blob/137335f2e3a525298ed9c0de6ccc262fa2484a7b/ScreenToGif/Util/LocalizationHelper.cs#L246)  
+
+-------------------
+* ### ImgUr auth  
+
+-------------------
+* ### Download of extra tools   
+
+-------------------
+* ### Net Framework 4.8 download  
+
+-------------------
+* ### Sending feedbacks  
+
+-------------------
+* ### Upload gifs via ImgUr
+
+-------------------
+* ### Upload gifs via Gfycat
+
+-------------------
+* ### Upload gifs via Yandex  
+
+-------------------
+* ### Executing post-encoding commands
