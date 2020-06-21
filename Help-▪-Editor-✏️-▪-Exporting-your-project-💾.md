@@ -1,6 +1,6 @@
 ## 🗃 Output types
 
-<p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/File-Types.png"/></p>
+<p align="center"><img alt="output types" src="https://www.screentogif.com/wiki/File-Types.png"/></p>
 
 **ScreenToGif** currently allows you to export your project as 5 different types of files:
 * _Animated GIF_: It's an old format, composed of a sequence of frames, each made up of a maximum of 256 colors.
