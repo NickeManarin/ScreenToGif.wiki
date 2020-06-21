@@ -2,7 +2,7 @@
 
 Some users are reporting the **video importer** stays in an infinite loading.
 
-<p align="center"><img alt="Without media features" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Without-Media-Features.png"/></p>
+<p align="center"><img alt="Without media features" src="https://www.screentogif.com/wiki/Without-Media-Features.png"/></p>
 
 ### Cause
 Some features are disabled on your Windows machine, such as Windows Media Player.
@@ -15,4 +15,4 @@ The tool that lets you import videos requires _Windows Media Player_ media featu
 
 Go to **Turn Windows features on or off**, scroll down until you see **Media Features**, check that option.
 
-<p align="center"><img alt="media features" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Media-Features.png"/></p>
+<p align="center"><img alt="media features" src="https://www.screentogif.com/wiki/Media-Features.png"/></p>
