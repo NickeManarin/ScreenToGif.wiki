@@ -4,9 +4,9 @@ For some users with `Windows 7 (SP1)` machines, the app crashes while opening th
 
 > Provide value on 'System.Windows.Markup.StaticExtension' threw an exception.
 
-<p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Issues-Editor-Load.png"/></p>
+<p align="center"><img alt="output types" src="https://www.screentogif.com/wiki/Issues-Editor-Load.png"/></p>
 
-<p align="center"><img alt="output types" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Issues-Editor-Load2.png"/></p>
+<p align="center"><img alt="output types" src="https://www.screentogif.com/wiki/Issues-Editor-Load2.png"/></p>
 
 ### Cause
 
