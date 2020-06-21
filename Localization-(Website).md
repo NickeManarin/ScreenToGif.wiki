@@ -2,7 +2,9 @@
 
 _First thing, check if the translation isn't already done! Or up to date._ 
 
-Currently, the only way to translate the texts of the website is by opening the **lang.js** file provided below with your preferred text editor. 
+Currently, the only way to translate the texts of the website is by opening the **en.json** file provided below with your preferred text editor. 
+
+To check if the translation to your language isn't already available, visit [ScreenToGif-Website > src > locales](https://github.com/NickeManarin/ScreenToGif-Website/tree/master/src/locales) and check if there's a **.json** file with the locale name of your language.
 
 ### 📡 Acquiring the translatable texts
 
@@ -14,19 +16,32 @@ Currently, the only way to translate the texts of the website is by opening the 
 
 _It looks easy, but there's a bunch of texts to translate. If you feel like there's too much texts, you can translate partially and let others as it is. Any help is valuable, so thank you for your contribution!_
 
+The most important parts to be translated are:
+* Navigation
+* Home
+* Downloads
+
+The second most important ones are:
+* Contact
+* Donation
+* Screenshots
+* Footer
+
+
 You just need to translate the content inside the double quotes:
 
-`s_home: "Home", \\This is a comment`
+`"title": "Share",`
 
 Example, English to Brazilian Portuguese.
 
-`s_home: "Início", \\This is a comment`
+`"title": "Compartilhar",`
 
-The `s_home` is the key to the text translation, the comma after the translatable text is required if there's another line of text afterwards, and the text after the double slashes `\\` is a comment and it should not be translated.
+The `"title":` is the key to the text translation, the comma after the translatable text is required if there's another line of text afterwards.
 
-_To represent a new line, you can use `<br>` and the browser will understand it._
+Some texts have special characters which should stay in the translated version:
 
-`s_source: "Source<br>Code",`
+`"follow": "<b>Follow</b> the project",` In this case, the text inside the `<b>` tag will be rendered in **bold**.  
+`"icons-by": "Icons by {0}",` In this example, the `{0}` will be replaced by the website with a dynamic and non-translatable text.
 
 ## 📩 After it's done
 
