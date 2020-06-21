@@ -14,7 +14,7 @@ There's two ways to translate the texts of this app. I recommend using the **Scr
 
 ### ✏ Translating
 
-![Translator](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Translator.png)
+![Translator](https://www.screentogif.com/wiki/Translator.png)
 
 The translation process is very basic, you can select a language of the list (at the top of the screen) or a open a translation by using the **Open** button.
 
