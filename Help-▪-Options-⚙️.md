@@ -1,11 +1,11 @@
-<p align="center"><img alt="options showdown" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Options.gif"/></p>
+<p align="center"><img alt="options showdown" src="https://www.screentogif.com/media/Options.gif"/></p>
 
 This is the window that allows you to adjust all the settings of the app.
 
 > ⚠️ This section of the wiki is currently under construction. ⚠️
 
 ## 📦 **Application**
-<p align="center"><img alt="options showdown" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Options-Application.png"/></p>
+<p align="center"><img alt="options showdown" src="https://www.screentogif.com/wiki/Options-Application.png"/></p>
 
 #### Screen Recorder
 * **Show the cursor in the recording**: For each captured frame, the app captures the cursor image.   
@@ -32,25 +32,25 @@ This is the window that allows you to adjust all the settings of the app.
 * **Ask me before discarding a project**: A dialog window will appear, questioning whether you want or not to discard the project.
 
 ## 📊 **Interface** 
-<p align="center"><img alt="options showdown" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Options-Interface.png"/></p>
+<p align="center"><img alt="options showdown" src="https://www.screentogif.com/wiki/Options-Interface.png"/></p>
 
 ## 🔨 **Automated Tasks** 
-<p align="center"><img alt="options showdown" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Options-AutomatedTasks.png"/></p>
+<p align="center"><img alt="options showdown" src="https://www.screentogif.com/wiki/Options-AutomatedTasks.png"/></p>
 
 ## ⌨ **Shortcuts** 
-<p align="center"><img alt="options showdown" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Options-Shortcuts.png"/></p>
+<p align="center"><img alt="options showdown" src="https://www.screentogif.com/wiki/Options-Shortcuts.png"/></p>
 
 ## 🗺 **Language**
-<p align="center"><img alt="options showdown" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Options-Language.png"/></p>
+<p align="center"><img alt="options showdown" src="https://www.screentogif.com/wiki/Options-Language.png"/></p>
 
 ## 🗃️ **Temp. Files**
-<p align="center"><img alt="options showdown" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Options-TemporaryFiles.png"/></p>
+<p align="center"><img alt="options showdown" src="https://www.screentogif.com/wiki/Options-TemporaryFiles.png"/></p>
 
 ## 🌐 **Upload Services**
-<p align="center"><img alt="options showdown" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Options-UploadServices.png"/></p>
+<p align="center"><img alt="options showdown" src="https://www.screentogif.com/wiki/Options-UploadServices.png"/></p>
 
 ## 🚩 **Extras**
-<p align="center"><img alt="options showdown" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Options-Extras.png"/></p>
+<p align="center"><img alt="options showdown" src="https://www.screentogif.com/wiki/Options-Extras.png"/></p>
 
 > ⚠️ This section of the wiki is currently under construction. ⚠️
 
