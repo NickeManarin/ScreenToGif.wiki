@@ -7,7 +7,7 @@ Module: [SharpDX.DXGI],
 ApiCode: **[DXGI_ERROR_INVALID_CALL/InvalidCall]**   
 Message: The application made a call that is invalid...
 
-<p align="center"><img alt="message" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Issues-DirectX-Message.png"/></p>
+<p align="center"><img alt="message" src="https://www.screentogif.com/wiki/Issues-DirectX-Message.png"/></p>
 
 ### Cause
 
@@ -20,11 +20,11 @@ If you are running the app on a notebook with a **discrete/dedicated** graphics 
 The only way to circumvent this issue is by forcing the app to run on the integrated GPU. And it can be done via two ways:
 
 1. By opening the control panel of your GPU (NVIDIA Control Panel or AMD equivalent):
-<p align="center"><img alt="nvidia control panel" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Issues-DirectX-NVidia.png"/></p>
+<p align="center"><img alt="nvidia control panel" src="https://www.screentogif.com/wiki/Issues-DirectX-NVidia.png"/></p>
 
 2. By opening the Windows Settings ([available since Windows build 17093](https://blogs.windows.com/windowsexperience/2018/02/07/announcing-windows-10-insider-preview-build-17093-pc/)):  
   a. Windows Settings > System > Display > Graphics settings (bottom of the page) > Classic app > Browse > (select app name on list) > Options > (Select `Power saving` option) > Save
-<p align="center"><img alt="windows settings" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Issues-DirectX-Settings.png"/></p>
+<p align="center"><img alt="windows settings" src="https://www.screentogif.com/wiki/Issues-DirectX-Settings.png"/></p>
 
 > ⚠ Even if the app is **already** running using the integrated graphics processor, the capture may fail if you are trying to record something on a secondary screen. 
 
