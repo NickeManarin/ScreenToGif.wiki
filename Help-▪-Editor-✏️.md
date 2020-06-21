@@ -1,4 +1,4 @@
-<p align="center"><img alt="editor" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Editor.png"/></p>
+<p align="center"><img alt="editor" src="https://www.screentogif.com/media/Editor.gif"/></p>
 
 The **Editor** is the main feature of ScreenToGif. It allows you to fine tune your recording (by removing unwanted frames, by adding annotations, _etc._) and also allows you to import gif and videos. 
 
@@ -13,7 +13,7 @@ It can be divided into four parts:
 
 ### Viewer
 
-<p align="center"><img alt="viewer" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Viewer.gif"/></p>
+<p align="center"><img alt="viewer" src="https://www.screentogif.com/wiki/Viewer.gif"/></p>
 
 The viewer consists of a zoomable control that supports *Mouse + Keyboard* interactions:  
 * **Zoom** <kbd>Ctrl + Scroll</kbd>: From 5% to 500%, using the scrollwheel while hovering the viewer to zoom.  
@@ -24,7 +24,7 @@ The viewer consists of a zoomable control that supports *Mouse + Keyboard* inter
 
 ### Frame list (and bottom controls)
 
-<p align="center"><img alt="frame list" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Editor-FrameList.png"/></p>
+<p align="center"><img alt="frame list" src="https://www.screentogif.com/wiki/Editor-FrameList.png"/></p>
 
 At the bottom of the **Editor** window, the app has this set of elements:
 
@@ -32,7 +32,7 @@ At the bottom of the **Editor** window, the app has this set of elements:
 
 Uh, it displays the frames. If you right-click on top of it, a context menu will open:
 
-<p align="center"><img alt="frame list" src="https://github.com/NickeManarin/ScreenToGif-Website/blob/master/wiki/Editor-FrameList-ContextMenu.png"/></p>
+<p align="center"><img alt="frame list" src="https://www.screentogif.com/wiki/Editor-FrameList-ContextMenu.png"/></p>
 
 * **Open image**: It opens the first selected frame with your default image viewer.  
 * **Open folder**: It browses to the folder where the app stores the frames. Take care to not change anything on that folder, because it will break the project (you may lose data).  
