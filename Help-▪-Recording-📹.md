@@ -1,9 +1,9 @@
-![Startup](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Startup.png)
+![Startup](https://www.screentogif.com/media/Startup.png)
 
 ScreenToGif allows you to record part of your screen with the **[Screen Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#screen-recorder)**, also there's the **[Webcam Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#webcam-recorder)** and the **[Board Recorder](https://github.com/NickeManarin/ScreenToGif/wiki/Help#board-recorder)**.
 
 ### Screen Recorder
-![Screen recorder window](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Recorder.png)
+![Screen recorder window](https://www.screentogif.com/media/Recorder.png)
 
 The screen recorder is composed of a hollow window with the main controls on the bottom.
 From the left to the right:
@@ -24,7 +24,7 @@ Notes:
 
 ### Webcam Recorder
 
-![Webcam Recorder](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Webcam.png)
+![Webcam Recorder](https://www.screentogif.com/media/Webcam.png)
 
 As the name suggests, this recorder captures the video feed from your webcam. Here's the list of elements from the left to the right:
 
@@ -42,7 +42,7 @@ Notes:
 
 ### Board Recorder
 
-![Board Recorder](https://github.com/NickeManarin/ScreenToGif-Website/blob/master/screenshots/Board.png)
+![Board Recorder](https://www.screentogif.com/media/Board.png)
 
 It's a recorder with a canvas where you can draw things. The ink controls are positioned above the canvas with some options to change the color and size of the tip of the pen.
 
