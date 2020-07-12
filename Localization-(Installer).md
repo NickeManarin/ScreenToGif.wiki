@@ -6,7 +6,7 @@ Currently, the only way to translate the texts of the installer is by downloadin
 
 ### 📡 Acquiring the translatable texts
 
-1. [Click in here to download the all texts resources, to be able to translate what you want](https://github.com/NickeManarin/ScreenToGif-Website/raw/master/downloads/Installer%20Translations.zip).
+1. [Click in here to download the all texts resources, to be able to translate what you want](https://www.screentogif.com/downloads/Installer%20Translations.zip).
 2. Open or create a new file with the language that you want to translate on your preferred text editor.  
   a. When creating a new translation, it's easier to just edit the English version and rename it later.  
 3. When saving the text, please use the UTF-8 encoding.  
