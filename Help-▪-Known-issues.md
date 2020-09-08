@@ -11,9 +11,10 @@ These are some issues that I receive a lot of feedback from, some of them happen
 * [[▓ Error after recording, while opening the editor window.|Help ▪ Issues ▪ Error while opening the Editor window]]  
 * [[▓ The video importer keeps loading indefinitely|Help ▪ Issues ▪ Video importer fails to load]]
 * ░ When saving a gif using the overwrite option while the output file has a usage lock, no error appears.
-* █ The Cinemagraph feature does not work correctly when applying to a project with a different dpi than the screen.
+* █ The newer recorder doesn't let you move (by dragging) the selected region to other windows.  
+* █ When using the capture option "Capture a frame only when something changes on screen" and moving the recording window, the recording will glitch.  
+* █ The Previous/Next repeat buttons are only triggering the events once.   
 
 ### 🆕 Experimental features
 * Full screen recording.
 * Capture using DesktopDuplication (DirectX).
-* Multi-DPI set of screens support.
