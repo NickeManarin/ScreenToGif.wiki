@@ -27,6 +27,7 @@ The second most important ones are:
 * Screenshots
 * Footer
 
+> It's okay if you can only translate a small portion of the texts. Non translated texts will default to English. :)
 
 You just need to translate the content inside the double quotes:
 
