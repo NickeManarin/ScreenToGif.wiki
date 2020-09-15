@@ -17,7 +17,7 @@ To check if the translation to your language isn't already available, visit [Scr
 _It looks easy, but there's a bunch of texts to translate. If you feel like there's too much texts, you can translate partially and let others as it is. Any help is valuable, so thank you for your contribution!_
 
 The most important parts to be translated are:
-* Navigation
+* Navigation - _It's the top bar, with links to other pages._
 * Home
 * Downloads
 
