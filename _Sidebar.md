@@ -2,10 +2,10 @@
 
 ### For Use
 
-* Microsoft Windows 7/8.1/10
-* [.Net Framework 4.8](http://go.microsoft.com/fwlink/?LinkId=2085155) or newer.
+* Microsoft Windows 7 SP1/8.1/10/11
+* [.NET 6 (Desktop Runtime)](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) or newer.
 
 ### For Development
 
-* Visual Studio 2019
-* [.Net Framework 4.8](http://go.microsoft.com/fwlink/?LinkId=2085155)
+* Visual Studio 2022
+* [.NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
